@@ -1,0 +1,5 @@
+results/
+openml_cache/
+__pycache__/
+*.log
+*.err

@@ -1,0 +1,6 @@
+openml_id,name,version,domain,n,p_raw,p_encoded,K,majority,minority,imbalance_ratio,classes_dropped
+40707,allbp,1,medicine,3772,29,54,3,3609,14,257.79,0
+35,dermatology,1,medicine,366,34,130,6,112,20,5.6,0
+1106,GCM,1,gene expression,190,16063,16063,14,30,10,3.0,0
+181,yeast,1,biology,1479,8,8,9,463,20,23.15,1
+30,page-blocks,1,document analysis,5473,10,10,5,4913,28,175.46,0

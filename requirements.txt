@@ -1,0 +1,10 @@
+# Pinned to the laptop environment "cs-svf" (Python 3.11.17), 2026-10-18.
+numpy==2.4.6
+scipy==1.17.1
+pandas
+scikit-learn==1.9.1
+xgboost==3.2.0
+lightgbm==4.7.0
+shap==0.51.0
+openml==0.15.1
+pytest

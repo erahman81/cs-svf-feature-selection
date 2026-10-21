@@ -1,0 +1,314 @@
+[
+  {
+    "domain": "medicine",
+    "info": {
+      "openml_id": 40707,
+      "name": "allbp",
+      "version": 1,
+      "target": "class",
+      "licence": "public",
+      "n_raw": 3772,
+      "p_raw": 29,
+      "class_counts_raw": {
+        "2": 3609,
+        "1": 149,
+        "0": 14
+      },
+      "categorical_columns": [
+        "sex",
+        "on_thyroxine",
+        "query_on_thyroxine",
+        "on_antithyroid_medication",
+        "sick",
+        "pregnant",
+        "thyroid_surgery",
+        "I131_treatment",
+        "query_hypothyroid",
+        "query_hyperthyroid",
+        "lithium",
+        "goitre",
+        "tumor",
+        "hypopituitary",
+        "psych",
+        "TSH_measured",
+        "T3_measured",
+        "TT4_measured",
+        "T4U_measured",
+        "FTI_measured",
+        "TBG_measured",
+        "TBG",
+        "referral_source"
+      ]
+    },
+    "report": {
+      "classes_dropped": {},
+      "labels": [
+        "0",
+        "1",
+        "2"
+      ],
+      "n": 3772,
+      "p": 29,
+      "K": 3,
+      "class_counts": {
+        "0": 14,
+        "1": 149,
+        "2": 3609
+      },
+      "imbalance_ratio": 257.7857142857143,
+      "missing_values": 0
+    },
+    "p_encoded": 54
+  },
+  {
+    "domain": "medicine",
+    "info": {
+      "openml_id": 35,
+      "name": "dermatology",
+      "version": 1,
+      "target": "class",
+      "licence": "Public",
+      "n_raw": 366,
+      "p_raw": 34,
+      "class_counts_raw": {
+        "1": 112,
+        "3": 72,
+        "2": 61,
+        "5": 52,
+        "4": 49,
+        "6": 20
+      },
+      "categorical_columns": [
+        "erythema",
+        "scaling",
+        "definite_borders",
+        "itching",
+        "koebner_phenomenon",
+        "polygonal_papules",
+        "follicular_papules",
+        "oral_mucosal_involvement",
+        "knee_and_elbow_involvement",
+        "scalp_involvement",
+        "family_history",
+        "melanin_incontinence",
+        "eosinophils_in_the_infiltrate",
+        "PNL_infiltrate",
+        "fibrosis_of_the_papillary_dermis",
+        "exocytosis",
+        "acanthosis",
+        "hyperkeratosis",
+        "parakeratosis",
+        "clubbing_of_the_rete_ridges",
+        "elongation_of_the_rete_ridges",
+        "thinning_of_the_suprapapillary_epidermis",
+        "spongiform_pustule",
+        "munro_microabcess",
+        "focal_hypergranulosis",
+        "disappearance_of_the_granular_layer",
+        "vacuolisation_and_damage_of_basal_layer",
+        "spongiosis",
+        "saw-tooth_appearance_of_retes",
+        "follicular_horn_plug",
+        "perifollicular_parakeratosis",
+        "inflammatory_monoluclear_inflitrate",
+        "band-like_infiltrate"
+      ]
+    },
+    "report": {
+      "classes_dropped": {},
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "n": 366,
+      "p": 34,
+      "K": 6,
+      "class_counts": {
+        "1": 112,
+        "2": 61,
+        "3": 72,
+        "4": 49,
+        "5": 52,
+        "6": 20
+      },
+      "imbalance_ratio": 5.6,
+      "missing_values": 8
+    },
+    "p_encoded": 130
+  },
+  {
+    "domain": "gene expression",
+    "info": {
+      "openml_id": 1106,
+      "name": "GCM",
+      "version": 1,
+      "target": "class",
+      "licence": "Public",
+      "n_raw": 190,
+      "p_raw": 16063,
+      "class_counts_raw": {
+        "Leukemia": 30,
+        "Lymphoma": 22,
+        "CNS": 20,
+        "Breast": 11,
+        "Lung": 11,
+        "Colorectal": 11,
+        "Bladder": 11,
+        "Renal": 11,
+        "Pancreas": 11,
+        "Ovary": 11,
+        "Mesothelioma": 11,
+        "Prostate": 10,
+        "Melanoma": 10,
+        "Uterus__Adeno": 10
+      },
+      "categorical_columns": []
+    },
+    "report": {
+      "classes_dropped": {},
+      "labels": [
+        "Bladder",
+        "Breast",
+        "CNS",
+        "Colorectal",
+        "Leukemia",
+        "Lung",
+        "Lymphoma",
+        "Melanoma",
+        "Mesothelioma",
+        "Ovary",
+        "Pancreas",
+        "Prostate",
+        "Renal",
+        "Uterus__Adeno"
+      ],
+      "n": 190,
+      "p": 16063,
+      "K": 14,
+      "class_counts": {
+        "Bladder": 11,
+        "Breast": 11,
+        "CNS": 20,
+        "Colorectal": 11,
+        "Leukemia": 30,
+        "Lung": 11,
+        "Lymphoma": 22,
+        "Melanoma": 10,
+        "Mesothelioma": 11,
+        "Ovary": 11,
+        "Pancreas": 11,
+        "Prostate": 10,
+        "Renal": 11,
+        "Uterus__Adeno": 10
+      },
+      "imbalance_ratio": 3.0,
+      "missing_values": 0
+    },
+    "p_encoded": 16063
+  },
+  {
+    "domain": "biology",
+    "info": {
+      "openml_id": 181,
+      "name": "yeast",
+      "version": 1,
+      "target": "class_protein_localization",
+      "licence": "Public",
+      "n_raw": 1484,
+      "p_raw": 8,
+      "class_counts_raw": {
+        "CYT": 463,
+        "NUC": 429,
+        "MIT": 244,
+        "ME3": 163,
+        "ME2": 51,
+        "ME1": 44,
+        "EXC": 35,
+        "VAC": 30,
+        "POX": 20,
+        "ERL": 5
+      },
+      "categorical_columns": []
+    },
+    "report": {
+      "classes_dropped": {
+        "ERL": 5
+      },
+      "labels": [
+        "CYT",
+        "EXC",
+        "ME1",
+        "ME2",
+        "ME3",
+        "MIT",
+        "NUC",
+        "POX",
+        "VAC"
+      ],
+      "n": 1479,
+      "p": 8,
+      "K": 9,
+      "class_counts": {
+        "CYT": 463,
+        "EXC": 35,
+        "ME1": 44,
+        "ME2": 51,
+        "ME3": 163,
+        "MIT": 244,
+        "NUC": 429,
+        "POX": 20,
+        "VAC": 30
+      },
+      "imbalance_ratio": 23.15,
+      "missing_values": 0
+    },
+    "p_encoded": 8
+  },
+  {
+    "domain": "document analysis",
+    "info": {
+      "openml_id": 30,
+      "name": "page-blocks",
+      "version": 1,
+      "target": "class",
+      "licence": "Public",
+      "n_raw": 5473,
+      "p_raw": 10,
+      "class_counts_raw": {
+        "1": 4913,
+        "2": 329,
+        "5": 115,
+        "4": 88,
+        "3": 28
+      },
+      "categorical_columns": []
+    },
+    "report": {
+      "classes_dropped": {},
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "n": 5473,
+      "p": 10,
+      "K": 5,
+      "class_counts": {
+        "1": 4913,
+        "2": 329,
+        "3": 28,
+        "4": 88,
+        "5": 115
+      },
+      "imbalance_ratio": 175.46428571428572,
+      "missing_values": 0
+    },
+    "p_encoded": 10
+  }
+]
