@@ -1,0 +1,5 @@
+item,value
+surrogate_fits,4400
+early_stopping_skipped,100
+early_stopping_datasets,1
+early_stopping_kdd,100

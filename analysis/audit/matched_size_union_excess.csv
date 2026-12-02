@@ -1,0 +1,14 @@
+label,folds,folds_larger,folds_smaller,max_excess
+anova@eq,220,0,0,0
+cs_svf_rank@eq,220,0,0,0
+gain@eq,220,0,0,0
+l1_lr@eq,220,0,0,0
+mi@eq,220,0,0,0
+mrmr@eq,220,0,0,0
+perclass_shap_topk@eq,220,55,0,12
+perm@eq,220,0,0,0
+pineda_mi@eq,220,78,0,12
+random@eq,220,0,0,0
+relieff@eq,220,0,0,0
+rus_shap_topk@eq,220,0,0,0
+shap_topk@eq,220,0,0,0

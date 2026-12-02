@@ -1,6 +1,23 @@
 openml_id,name,version,domain,n,p_raw,p_encoded,K,majority,minority,imbalance_ratio,classes_dropped
 40707,allbp,1,medicine,3772,29,54,3,3609,14,257.79,0
+40682,thyroid-new,1,medicine,215,5,5,3,150,30,5.0,0
 35,dermatology,1,medicine,366,34,130,6,112,20,5.6,0
+6,letter,1,handwriting,20000,16,16,26,813,734,1.11,0
+5,arrhythmia,1,medicine,429,279,341,8,245,13,18.85,8
+1466,cardiotocography,1,medicine,2126,25,25,10,579,53,10.92,0
 1106,GCM,1,gene expression,190,16063,16063,14,30,10,3.0,0
+1515,micro-mass,2,microbiology,571,1300,1300,20,60,11,5.45,0
 181,yeast,1,biology,1479,8,8,9,463,20,23.15,1
+39,ecoli,1,biology,327,7,7,5,143,20,7.15,3
 30,page-blocks,1,document analysis,5473,10,10,5,4913,28,175.46,0
+40685,shuttle,1,aerospace,58000,9,9,7,45586,10,4558.6,0
+182,satimage,1,remote sensing,6430,36,36,6,1531,625,2.45,0
+40691,wine-quality-red,1,food science,1599,11,11,6,681,10,68.1,0
+40498,wine-quality-white,1,food science,4893,11,11,6,2198,20,109.9,1
+2,anneal,1,manufacturing,890,38,53,4,684,40,17.1,2
+40670,dna,1,genomics,3186,180,360,3,1654,765,2.16,0
+1476,gas-drift,1,chemical sensing,13910,128,128,6,3009,1641,1.83,0
+1475,first-order-theorem-proving,1,automated reasoning,6118,51,51,6,2554,486,5.26,0
+40672,fars,1,traffic safety,100959,29,107,7,42116,299,140.86,1
+1596,covertype,4,ecology,581012,54,98,7,283301,2747,103.13,0
+1113,KDDCup99,1,network security,145552,41,121,17,87831,10,8783.1,6

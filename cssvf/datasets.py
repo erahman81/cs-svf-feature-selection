@@ -6,7 +6,12 @@ All cleaning lives here. Rules, fixed in advance:
   3. covertype, fars and KDDCup99 training folds are capped at 50,000 rows
      (applied in the runner, inside each training fold, never to test folds);
   4. imputation and one-hot encoding are fitted inside each training fold
-     (see ``make_preprocessor``).
+     (see ``make_preprocessor``);
+  5. target leakage (D-014): a feature column that is a deterministic function of
+     the target -- constant within every class but not constant overall -- is
+     dropped and listed as ``leakage_dropped``. Columns where one value with
+     support >= 10 has class purity >= 0.99 are only flagged (``purity_flags``)
+     for manual review, never dropped automatically.
 """
 
 from __future__ import annotations
@@ -24,6 +29,8 @@ from sklearn.preprocessing import OneHotEncoder
 
 MIN_CLASS_SIZE = 10
 TRAIN_CAP = 50_000
+PURITY_FLAG = 0.99       # rule 5: flag a column value this pure for one class ...
+PURITY_SUPPORT = 10      # ... if it occurs at least this often
 
 
 @dataclass(frozen=True)
@@ -88,8 +95,37 @@ def load_raw(openml_id: int, cache_dir: str | Path | None = None):
     return X, y, info
 
 
+def leakage_columns(X: pd.DataFrame, y) -> list[str]:
+    """Rule 5: columns constant within every class (NaN counts as a value) but not constant overall."""
+    y = pd.Series(np.asarray(y), index=X.index)
+    out = []
+    for c in X.columns:
+        col = X[c]
+        if col.nunique(dropna=False) > 1 and (col.groupby(y).nunique(dropna=False) <= 1).all():
+            out.append(str(c))
+    return out
+
+
+def purity_flags(X: pd.DataFrame, y, threshold: float = PURITY_FLAG, support: int = PURITY_SUPPORT) -> dict:
+    """Rule 5 flag: {column: [(value, support, purity, class)]} for values whose class purity >= threshold."""
+    y = pd.Series(np.asarray(y), index=X.index)
+    flags = {}
+    for c in X.columns:
+        col = X[c]
+        vc = col.value_counts()
+        vc = vc[vc >= support]
+        hits = []
+        for v, n in vc.items():
+            share = y[col == v].value_counts(normalize=True)
+            if share.iloc[0] >= threshold:
+                hits.append((str(v), int(n), round(float(share.iloc[0]), 4), str(share.index[0])))
+        if hits:
+            flags[str(c)] = hits
+    return flags
+
+
 def clean(X: pd.DataFrame, y: pd.Series, spec: DatasetSpec):
-    """Apply the fixed cleaning rules 1-2. Returns X, y (labels encoded 0..K-1), report."""
+    """Apply the fixed cleaning rules 1, 2 and 5. Returns X, y (labels encoded 0..K-1), report."""
     report: dict = {}
     if spec.dedupe:
         before = len(X)
@@ -105,6 +141,11 @@ def clean(X: pd.DataFrame, y: pd.Series, spec: DatasetSpec):
     labels = sorted(y.astype(str).unique())
     y_enc = y.astype(str).map({c: i for i, c in enumerate(labels)}).to_numpy()
     report["labels"] = labels
+    leak = leakage_columns(X, y_enc)
+    if leak:
+        X = X.drop(columns=leak)
+    report["leakage_dropped"] = leak
+    report["purity_flags"] = purity_flags(X, y_enc)
     counts_after = np.bincount(y_enc)
     report.update(
         n=int(len(y_enc)),
@@ -175,6 +216,8 @@ def dataset_card(spec: DatasetSpec, info: dict, report: dict) -> str:
         f"  dropped classes: {report['classes_dropped'] or 'none'}"
         + (f"; duplicates removed: {report['duplicates_removed']}" if "duplicates_removed" in report else ""),
         f"  missing values: {report['missing_values']}",
+        f"  leakage dropped (rule 5): {report.get('leakage_dropped') or 'none'}",
+        f"  purity flags for manual review (rule 5): {report.get('purity_flags') or 'none'}",
     ]
     return "\n".join(lines)
 

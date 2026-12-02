@@ -1,0 +1,20 @@
+sel,xgb,rf,lr
+all,7.48,8.28,7.2
+anova@eq,9.85,12.15,9.1
+boruta,10.58,11.12,10.72
+cs_svf E,11.82,12.18,13.68
+cs_svf U,8.7,6.62,8.48
+cs_svf_global,8.2,5.9,8.05
+cs_svf_rank,11.65,10.48,10.3
+gain@eq,9.48,8.35,9.0
+l1_lr@eq,9.3,11.3,9.35
+mi@eq,10.58,10.78,9.0
+mrmr@eq,11.28,11.12,10.28
+perclass_shap_topk@eq U,8.75,6.82,7.68
+perm@eq,10.4,9.55,10.0
+pineda_mi@eq U,10.1,10.95,10.6
+random@eq,16.38,15.88,15.92
+relieff@eq,8.68,12.32,11.6
+rfecv,9.02,9.78,10.48
+rus_shap_topk@eq,9.75,8.98,10.32
+shap_topk@eq,8.02,7.45,8.25

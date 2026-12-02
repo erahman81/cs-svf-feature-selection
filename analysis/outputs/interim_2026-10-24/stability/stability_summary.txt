@@ -1,0 +1,91 @@
+Stability across 10 outer folds; 22 datasets. Nogueira is NaN when a selector keeps all features.
+
+Median across datasets
+                         datasets_defined  median_nogueira  median_jaccard  median_k
+selector                                                                            
+cs_svf_global                          19            0.758           0.846     23.95
+shap_topk@eq                           19            0.637           0.872     23.95
+gain@eq                                19            0.559           0.782     23.95
+perclass_shap_topk@eq U                19            0.634           0.836     26.00
+mrmr@eq                                19            0.820           0.890     23.95
+anova@eq                               19            0.779           0.887     23.95
+relieff@eq                             19            0.796           0.884     23.95
+l1_lr@eq                               19            0.751           0.845     23.95
+mi@eq                                  19            0.674           0.842     23.95
+perm@eq                                19            0.510           0.788     23.95
+rus_shap_topk@eq                       19            0.593           0.799     23.95
+random@eq                              19           -0.000           0.344     23.95
+cs_svf U                               19            0.750           0.857     26.00
+boruta                                 17            0.872           0.932     14.15
+rfecv                                  22            0.401           0.714     29.95
+
+Per-dataset Nogueira (matched size: cs_svf_global and the @eq rankers)
+selector                     cs_svf_global  shap_topk@eq  gain@eq  perclass_shap_topk@eq U  mrmr@eq  anova@eq  relieff@eq  l1_lr@eq  mi@eq  perm@eq  rus_shap_topk@eq  random@eq  cs_svf U  boruta  rfecv
+dataset                                                                                                                                                                                                  
+GCM                                  0.475         0.217    0.171                    0.234    0.203     0.609       0.841     0.546  0.467    0.106             0.161      0.001     0.456   0.542  0.282
+KDDCup99                             0.798         0.748    0.696                    0.739    0.849     0.813       0.585     0.786  0.674    0.636             0.852     -0.011     0.821   0.849  0.396
+allbp                                0.792         0.830    0.564                    0.747    0.867     0.840       0.837     0.830  0.857    0.609             0.758      0.020     0.815   0.887  0.197
+anneal                               0.932         0.914    0.765                    0.839    0.844     0.842       0.929     0.891  0.671    0.820             0.767     -0.000     0.917   0.950  0.441
+arrhythmia                           0.641         0.461    0.369                    0.446    0.684     0.741       0.762     0.462  0.627    0.318             0.386     -0.004     0.656   0.797  0.506
+cardiotocography                     0.808         0.944    0.944                    0.944    0.936     0.779       0.915     0.944  0.912    0.944             0.850     -0.027     0.805   1.000  1.000
+covertype                            0.649         0.637    0.651                    0.634    0.643     0.831       0.845     0.751  0.829    0.546             0.682      0.004     0.661   0.978  0.541
+dermatology                          0.801         0.670    0.571                    0.632    0.905     0.910       0.885     0.849  0.748    0.718             0.593     -0.029     0.790   0.919  0.259
+dna                                  0.758         0.615    0.539                    0.594    0.820     0.922       0.618     0.735  0.482    0.427             0.578     -0.016     0.737   0.821  0.438
+ecoli                                1.000         1.000    0.860                    1.000    1.000     1.000       1.000     1.000  1.000    1.000             1.000      0.067     1.000   1.000  0.311
+fars                                 0.618         0.621    0.466                    0.640    0.697     0.757       0.650     0.504  0.670    0.382             0.644     -0.007     0.586   0.768  0.460
+first-order-theorem-proving          1.000         1.000    1.000                    1.000    0.388     0.456       0.796     1.000  0.524   -0.020             1.000     -0.020     0.907   0.944  0.276
+gas-drift                            0.816         0.390    0.162                    0.386    0.897     0.631       0.656     0.369  0.871    0.069             0.339      0.018     0.072     NaN  0.436
+letter                                 NaN           NaN      NaN                      NaN      NaN       NaN         NaN       NaN    NaN      NaN               NaN        NaN       NaN     NaN  0.541
+micro-mass                           0.755         0.599    0.510                    0.579    0.901     0.815       0.761     0.768  0.702    0.815             0.532     -0.000     0.750   0.872  0.284
+page-blocks                          0.198         0.198    0.045                    0.045    0.045     0.045       0.198     0.198  0.198   -0.031            -0.031     -0.031     0.306     NaN  0.321
+satimage                               NaN           NaN      NaN                      NaN      NaN       NaN         NaN       NaN    NaN      NaN               NaN        NaN       NaN     NaN  0.305
+shuttle                              0.645         0.797    0.611                    0.637    0.797     0.747       0.797     0.747  0.797    0.510             0.341     -0.030     0.896   0.091  0.406
+thyroid-new                            NaN           NaN      NaN                      NaN      NaN       NaN         NaN       NaN    NaN      NaN               NaN        NaN       NaN     NaN  0.425
+wine-quality-red                     0.632         0.616    0.559                    0.483    0.786     0.729       0.745     0.405  0.777    0.211             0.219      0.033     0.461   0.764  0.406
+wine-quality-white                   0.525         0.351    0.312                    0.207    0.525     0.467       0.351     0.234  0.292    0.079             0.060      0.021     0.139   1.000  0.250
+yeast                                1.000         1.000    0.213                    1.000    1.000     1.000       1.000     1.000  0.594    0.771             1.000      0.010     1.000   0.826 -0.013
+
+Wilcoxon signed-rank on Nogueira, cs_svf_global minus each selector (Holm within the @eq family; own-size selectors adjusted separately)
+                     vs  n  median_diff  global_more_stable  global_less_stable      p  p_holm
+           shap_topk@eq 19       0.0162                  11                   4 0.0413  0.2476
+                gain@eq 19       0.1667                  16                   2 0.0001  0.0011
+perclass_shap_topk@eq U 19       0.0926                  14                   2 0.0013  0.0105
+                mrmr@eq 19      -0.0504                   5                  11 0.4637  1.0000
+               anova@eq 19      -0.0476                   6                  11 0.4038  1.0000
+             relieff@eq 19      -0.0061                   6                  10 0.7820  1.0000
+               l1_lr@eq 19       0.0000                   8                   7 0.4887  1.0000
+                  mi@eq 19       0.0077                  10                   7 0.3778  1.0000
+                perm@eq 19       0.2286                  16                   2 0.0001  0.0013
+       rus_shap_topk@eq 19       0.1791                  12                   4 0.0021  0.0150
+              random@eq 19       0.7725                  19                   0 0.0000  0.0000
+               cs_svf U 19       0.0053                  11                   6 0.3778  0.3778
+                 boruta 17      -0.0949                   3                  13 0.0577  0.1154
+                  rfecv 19       0.3199                  17                   2 0.0001  0.0002
+
+Per-class stability within CS-SVF (Mode U subsets per class)
+                             classes  median_nogueira  min_nogueira  smallest_class_n  smallest_class_nogueira  union_nogueira
+dataset                                                                                                                       
+GCM                               14            0.473         0.433                10                    0.479           0.456
+KDDCup99                          17            0.768         0.710                10                    0.710           0.821
+allbp                              3            0.768         0.667                14                    0.667           0.815
+anneal                             4            0.920         0.872                40                    0.923           0.917
+arrhythmia                         8            0.608         0.519                13                    0.519           0.656
+cardiotocography                  10            0.837         0.769                53                    0.845           0.805
+covertype                          7            0.768         0.672              2747                    0.699           0.661
+dermatology                        6            0.768         0.710                20                    0.751           0.790
+dna                                3            0.788         0.768               765                    0.822           0.737
+ecoli                              5            1.000         0.932                20                    1.000           1.000
+fars                               7            0.684         0.518               299                    0.518           0.586
+first-order-theorem-proving        6            0.604         0.517               486                    0.607           0.907
+gas-drift                          6            0.626         0.335              1641                    0.335           0.072
+letter                            26            0.766        -0.006               734                      NaN             NaN
+micro-mass                        20            0.728         0.690                11                    0.716           0.750
+page-blocks                        5            0.711         0.275                28                    0.711           0.306
+satimage                           6            0.121         0.121               625                      NaN             NaN
+shuttle                            7            0.760         0.666                10                    0.830           0.896
+thyroid-new                        3            0.015         0.015                30                    0.015             NaN
+wine-quality-red                   6            0.671         0.565                10                    0.593           0.461
+wine-quality-white                 6            0.611         0.357                20                    0.598           0.139
+yeast                              9            0.792         0.653                20                    0.931           1.000
+median over datasets: per-class median 0.744, smallest class 0.705, union 0.750
+Spearman(class size, per-class Nogueira) over all classes: 0.197 (p 0.013)

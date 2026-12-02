@@ -1,0 +1,969 @@
+section,table,row,column,value
+A,t1,0.5,per_class_q01:min_class_own_recall,0.14259259259259258
+A,t1,0.5,per_class_q01:signal_recall,0.5529521404521405
+A,t1,0.5,per_class_q01:n_noise_selected,2.05
+A,t1,0.5,global_q05:min_class_own_recall,0.1388888888888889
+A,t1,0.5,global_q05:signal_recall,0.5528318903318903
+A,t1,0.5,global_q05:n_noise_selected,1.9333333333333333
+A,t1,0.75,per_class_q01:min_class_own_recall,0.4259259259259259
+A,t1,0.75,per_class_q01:signal_recall,0.7581529581529581
+A,t1,0.75,per_class_q01:n_noise_selected,2.75
+A,t1,0.75,global_q05:min_class_own_recall,0.45555555555555555
+A,t1,0.75,global_q05:signal_recall,0.7801767676767677
+A,t1,0.75,global_q05:n_noise_selected,3.2222222222222223
+A,t1,1,per_class_q01:min_class_own_recall,0.7203703703703703
+A,t1,1,per_class_q01:signal_recall,0.8906265031265032
+A,t1,1,per_class_q01:n_noise_selected,3.9722222222222223
+A,t1,1,global_q05:min_class_own_recall,0.7222222222222222
+A,t1,1,global_q05:signal_recall,0.8976430976430976
+A,t1,1,global_q05:n_noise_selected,4.277777777777778
+A,check,δ 0.5 per-class q.01 smallest,regenerated,0.14259259259259258
+A,check,δ 0.5 per-class q.01 signal,regenerated,0.5529521404521404
+A,check,δ 0.5 per-class q.01 noise,regenerated,2.05
+A,check,δ 0.5 global q.05 smallest,regenerated,0.1388888888888889
+A,check,δ 0.5 global q.05 signal,regenerated,0.5528318903318903
+A,check,δ 0.5 global q.05 noise,regenerated,1.9333333333333333
+A,check,δ 0.75 per-class q.01 smallest,regenerated,0.4259259259259259
+A,check,δ 0.75 per-class q.01 signal,regenerated,0.7581529581529581
+A,check,δ 0.75 per-class q.01 noise,regenerated,2.75
+A,check,δ 0.75 global q.05 smallest,regenerated,0.45555555555555555
+A,check,δ 0.75 global q.05 signal,regenerated,0.7801767676767676
+A,check,δ 0.75 global q.05 noise,regenerated,3.2222222222222223
+A,check,δ 1 per-class q.01 smallest,regenerated,0.7203703703703704
+A,check,δ 1 per-class q.01 signal,regenerated,0.8906265031265032
+A,check,δ 1 per-class q.01 noise,regenerated,3.9722222222222223
+A,check,δ 1 global q.05 smallest,regenerated,0.7222222222222222
+A,check,δ 1 global q.05 signal,regenerated,0.8976430976430976
+A,check,δ 1 global q.05 noise,regenerated,4.277777777777778
+A,check,K=10 per-class q.01 smallest,regenerated,0.4777777777777778
+A,check,K=10 global q.05 smallest,regenerated,0.4481481481481481
+A,check,K=10 per-class q.01 noise,regenerated,5.361111111111111
+A,check,K=10 global q.05 noise,regenerated,5.333333333333333
+A,check,"same q 0.01: per-class minus global, noise",regenerated,1.2314814814814814
+A,check,"same q 0.05: per-class minus global, noise",regenerated,2.6203703703703702
+A,check,"same q 0.2: per-class minus global, noise",regenerated,9.394444444444444
+A,t2,1 / 0.01,global_equal,0.32592592592592595
+A,t2,1 / 0.01,global_prior,0.32592592592592595
+A,t2,1 / 0.01,prior_minus_equal,0.0
+A,t2,1 / 0.05,global_equal,0.3851851851851852
+A,t2,1 / 0.05,global_prior,0.3851851851851852
+A,t2,1 / 0.05,prior_minus_equal,0.0
+A,t2,1 / 0.2,global_equal,0.4691358024691358
+A,t2,1 / 0.2,global_prior,0.4691358024691358
+A,t2,1 / 0.2,prior_minus_equal,0.0
+A,t2,10 / 0.01,global_equal,0.4271604938271605
+A,t2,10 / 0.01,global_prior,0.4222222222222222
+A,t2,10 / 0.01,prior_minus_equal,-0.00493827160493826
+A,t2,10 / 0.05,global_equal,0.4765432098765432
+A,t2,10 / 0.05,global_prior,0.48641975308641966
+A,t2,10 / 0.05,prior_minus_equal,0.009876543209876465
+A,t2,10 / 0.2,global_equal,0.5703703703703704
+A,t2,10 / 0.2,global_prior,0.6
+A,t2,10 / 0.2,prior_minus_equal,0.02962962962962956
+A,t2,50 / 0.01,global_equal,0.4098765432098765
+A,t2,50 / 0.01,global_prior,0.39753086419753086
+A,t2,50 / 0.01,prior_minus_equal,-0.012345679012345623
+A,t2,50 / 0.05,global_equal,0.4567901234567901
+A,t2,50 / 0.05,global_prior,0.45925925925925926
+A,t2,50 / 0.05,prior_minus_equal,0.002469135802469158
+A,t2,50 / 0.2,global_equal,0.5580246913580247
+A,t2,50 / 0.2,global_prior,0.5679012345679013
+A,t2,50 / 0.2,prior_minus_equal,0.009876543209876631
+A,t2,200 / 0.01,global_equal,0.4074074074074074
+A,t2,200 / 0.01,global_prior,0.3851851851851852
+A,t2,200 / 0.01,prior_minus_equal,-0.0222222222222222
+A,t2,200 / 0.05,global_equal,0.43703703703703706
+A,t2,200 / 0.05,global_prior,0.41234567901234565
+A,t2,200 / 0.05,prior_minus_equal,-0.024691358024691412
+A,t2,200 / 0.2,global_equal,0.5456790123456791
+A,t2,200 / 0.2,global_prior,0.5185185185185185
+A,t2,200 / 0.2,prior_minus_equal,-0.02716049382716057
+A,check,IR 200 q.05 prior smallest,regenerated,0.41234567901234565
+A,check,IR 200 q.05 equal smallest,regenerated,0.43703703703703706
+B,t1,0.01,per_class_smallest,0.036419753086419746
+B,t1,0.01,global_smallest,0.027160493827160494
+B,t1,0.01,signal_diff,0.016586499919833297
+B,t1,0.01,per_class_noise,2.85
+B,t1,0.01,global_noise,1.7518518518518518
+B,t1,0.01,noise_diff,1.0981481481481483
+B,t1,0.05,per_class_smallest,0.07160493827160494
+B,t1,0.05,global_smallest,0.0345679012345679
+B,t1,0.05,signal_diff,0.03188632355299026
+B,t1,0.05,per_class_noise,5.65
+B,t1,0.05,global_noise,3.22962962962963
+B,t1,0.05,noise_diff,2.4203703703703705
+B,t1,0.2,per_class_smallest,0.18580246913580245
+B,t1,0.2,global_smallest,0.08333333333333333
+B,t1,0.2,signal_diff,0.050434904601571184
+B,t1,0.2,per_class_noise,16.203703703703702
+B,t1,0.2,global_noise,7.270370370370371
+B,t1,0.2,noise_diff,8.933333333333332
+B,t2,0.01,min_class_own_recall_noflip,0.42962962962962964
+B,t2,0.01,min_class_own_recall_flip,0.036419753086419746
+B,t2,0.01,signal_recall_noflip,0.733910533910534
+B,t2,0.01,signal_recall_flip,0.6712301587301588
+B,t2,0.01,signal_drop,0.06268037518037517
+B,t2,0.05,min_class_own_recall_noflip,0.5037037037037037
+B,t2,0.05,min_class_own_recall_flip,0.07160493827160494
+B,t2,0.05,signal_recall_noflip,0.7803391053391053
+B,t2,0.05,signal_recall_flip,0.7121993746993747
+B,t2,0.05,signal_drop,0.06813973063973067
+B,t2,0.2,min_class_own_recall_noflip,0.6240740740740741
+B,t2,0.2,min_class_own_recall_flip,0.18580246913580245
+B,t2,0.2,signal_recall_noflip,0.8389169472502805
+B,t2,0.2,signal_recall_flip,0.766223745390412
+B,t2,0.2,signal_drop,0.0726932018598685
+B,check,q 0.01 per-class smallest,regenerated,0.036419753086419746
+B,check,q 0.01 global smallest,regenerated,0.027160493827160494
+B,check,q 0.01 signal difference,regenerated,0.016586499919833297
+B,check,q 0.01 noise difference,regenerated,1.0981481481481483
+B,check,"q 0.01 per-class smallest, no flip",regenerated,0.42962962962962964
+B,check,"q 0.01 per-class smallest, flip",regenerated,0.036419753086419746
+B,check,q 0.05 per-class smallest,regenerated,0.07160493827160494
+B,check,q 0.05 global smallest,regenerated,0.0345679012345679
+B,check,q 0.05 signal difference,regenerated,0.03188632355299026
+B,check,q 0.05 noise difference,regenerated,2.4203703703703705
+B,check,q 0.2 per-class smallest,regenerated,0.18580246913580245
+B,check,q 0.2 global smallest,regenerated,0.08333333333333333
+B,check,q 0.2 signal difference,regenerated,0.050434904601571184
+B,check,q 0.2 noise difference,regenerated,8.933333333333332
+B,check,"q 0.2 per-class smallest, no flip",regenerated,0.6240740740740741
+B,check,"q 0.2 per-class smallest, flip",regenerated,0.18580246913580245
+B,check,K=10 q.20 per-class smallest,regenerated,0.2037037037037037
+B,check,K=10 q.20 global smallest,regenerated,0.0685185185185185
+B,check,"signal drop, lowest over q",regenerated,0.06268037518037517
+B,check,"signal drop, highest over q",regenerated,0.0726932018598685
+C,t1,main,min_class_own_recall,-0.053780864197530864
+C,t1,main,n_noise_selected,0.5856481481481481
+C,t1,signflip,min_class_own_recall,-0.004475308641975309
+C,t1,signflip,n_noise_selected,0.6094907407407407
+C,t2,main,min_class_own_recall,-0.020370370370370372
+C,t2,main,n_noise_selected,1.7555555555555555
+C,t2,signflip,min_class_own_recall,0.009876543209876543
+C,t2,signflip,n_noise_selected,1.8601851851851852
+C,check,"main, all methods: smallest",regenerated,-0.053780864197530864
+C,check,"main, all methods: noise",regenerated,0.5856481481481481
+C,check,"sign-flip, all methods: smallest",regenerated,-0.004475308641975309
+C,check,"sign-flip, all methods: noise",regenerated,0.6094907407407407
+C,check,"main, per-class: smallest",regenerated,-0.020370370370370372
+C,check,"main, per-class: noise",regenerated,1.7555555555555555
+C,check,"sign-flip, per-class: smallest",regenerated,0.009876543209876543
+C,check,"sign-flip, per-class: noise",regenerated,1.8601851851851852
+C,t3,main / 0.01,mean_diff,0.010185185185185186
+C,t3,main / 0.01,higher,41.0
+C,t3,main / 0.01,lower,29.0
+C,t3,main / 0.01,tied,290.0
+C,t3,main / 0.05,mean_diff,0.0037037037037037043
+C,t3,main / 0.05,higher,46.0
+C,t3,main / 0.05,lower,40.0
+C,t3,main / 0.05,tied,274.0
+C,t3,main / 0.2,mean_diff,0.013888888888888888
+C,t3,main / 0.2,higher,57.0
+C,t3,main / 0.2,lower,46.0
+C,t3,main / 0.2,tied,257.0
+C,t3,signflip / 0.01,mean_diff,0.0037037037037037043
+C,t3,signflip / 0.01,higher,17.0
+C,t3,signflip / 0.01,lower,12.0
+C,t3,signflip / 0.01,tied,331.0
+C,t3,signflip / 0.05,mean_diff,-0.0037037037037037043
+C,t3,signflip / 0.05,higher,31.0
+C,t3,signflip / 0.05,lower,33.0
+C,t3,signflip / 0.05,tied,296.0
+C,t3,signflip / 0.2,mean_diff,0.01296296296296296
+C,t3,signflip / 0.2,higher,72.0
+C,t3,signflip / 0.2,lower,60.0
+C,t3,signflip / 0.2,tied,228.0
+C,t4,main / 3,mean_diff,0.01759259259259259
+C,t4,main / 3,higher,45.0
+C,t4,main / 3,lower,29.0
+C,t4,main / 3,tied,286.0
+C,t4,main / 6,mean_diff,0.004629629629629632
+C,t4,main / 6,higher,46.0
+C,t4,main / 6,lower,38.0
+C,t4,main / 6,tied,276.0
+C,t4,main / 10,mean_diff,0.005555555555555558
+C,t4,main / 10,higher,53.0
+C,t4,main / 10,lower,48.0
+C,t4,main / 10,tied,259.0
+C,t4,signflip / 3,mean_diff,0.0009259259259259255
+C,t4,signflip / 3,higher,28.0
+C,t4,signflip / 3,lower,28.0
+C,t4,signflip / 3,tied,304.0
+C,t4,signflip / 6,mean_diff,-0.0018518518518518526
+C,t4,signflip / 6,higher,37.0
+C,t4,signflip / 6,lower,40.0
+C,t4,signflip / 6,tied,283.0
+C,t4,signflip / 10,mean_diff,0.013888888888888888
+C,t4,signflip / 10,higher,55.0
+C,t4,signflip / 10,lower,37.0
+C,t4,signflip / 10,tied,268.0
+C,check,main q 0.01 mean difference,regenerated,0.010185185185185186
+C,check,main q 0.01 higher,regenerated,41.0
+C,check,main q 0.01 lower,regenerated,29.0
+C,check,main q 0.01 tied,regenerated,290.0
+C,check,main q 0.05 mean difference,regenerated,0.0037037037037037043
+C,check,main q 0.05 higher,regenerated,46.0
+C,check,main q 0.05 lower,regenerated,40.0
+C,check,main q 0.05 tied,regenerated,274.0
+C,check,main q 0.2 mean difference,regenerated,0.013888888888888888
+C,check,main q 0.2 higher,regenerated,57.0
+C,check,main q 0.2 lower,regenerated,46.0
+C,check,main q 0.2 tied,regenerated,257.0
+C,check,main K 3 mean difference,regenerated,0.01759259259259259
+C,check,main K 6 mean difference,regenerated,0.004629629629629632
+C,check,main K 10 mean difference,regenerated,0.005555555555555558
+C,check,sign-flip q .20 mean difference,regenerated,0.01296296296296296
+C,check,sign-flip q .20 K 6 mean difference,regenerated,-4.625929269271485e-18
+C,check,sign-flip q .20 K 6 higher,regenerated,21.0
+C,check,sign-flip q .20 K 6 lower,regenerated,22.0
+C,check,sign-flip q .20 K 10 mean difference,regenerated,0.03611111111111111
+C,check,sign-flip q .20 K 10 higher,regenerated,32.0
+C,check,sign-flip q .20 K 10 lower,regenerated,19.0
+D,t1,0.01 / 20,configs,36.0
+D,t1,0.01 / 20,mean_fdp,0.027320795093423316
+D,t1,0.01 / 20,above_q_2se,3.0
+D,t1,0.01 / 200,configs,36.0
+D,t1,0.01 / 200,mean_fdp,0.12240078650368444
+D,t1,0.01 / 200,above_q_2se,24.0
+D,t1,0.05 / 20,configs,36.0
+D,t1,0.05 / 20,mean_fdp,0.03708123840097368
+D,t1,0.05 / 20,above_q_2se,0.0
+D,t1,0.05 / 200,configs,36.0
+D,t1,0.05 / 200,mean_fdp,0.17631270449982195
+D,t1,0.05 / 200,above_q_2se,28.0
+D,t1,0.2 / 20,configs,36.0
+D,t1,0.2 / 20,mean_fdp,0.08608124972477235
+D,t1,0.2 / 20,above_q_2se,0.0
+D,t1,0.2 / 200,configs,36.0
+D,t1,0.2 / 200,mean_fdp,0.3163365057211226
+D,t1,0.2 / 200,above_q_2se,22.0
+D,t2,0.01 / 20,configs,36.0
+D,t2,0.01 / 20,mean_fdp,0.027320795093423316
+D,t2,0.01 / 20,above_q_2se,3.0
+D,t2,0.01 / 200,configs,36.0
+D,t2,0.01 / 200,mean_fdp,0.12240078650368444
+D,t2,0.01 / 200,above_q_2se,24.0
+D,t2,0.01 / 2000,configs,36.0
+D,t2,0.01 / 2000,mean_fdp,0.1347559756676418
+D,t2,0.01 / 2000,above_q_2se,21.0
+D,t2,0.05 / 20,configs,36.0
+D,t2,0.05 / 20,mean_fdp,0.03708123840097368
+D,t2,0.05 / 20,above_q_2se,0.0
+D,t2,0.05 / 200,configs,36.0
+D,t2,0.05 / 200,mean_fdp,0.17631270449982195
+D,t2,0.05 / 200,above_q_2se,28.0
+D,t2,0.05 / 2000,configs,36.0
+D,t2,0.05 / 2000,mean_fdp,0.2126107635165479
+D,t2,0.05 / 2000,above_q_2se,20.0
+D,t2,0.2 / 20,configs,36.0
+D,t2,0.2 / 20,mean_fdp,0.08608124972477235
+D,t2,0.2 / 20,above_q_2se,0.0
+D,t2,0.2 / 200,configs,36.0
+D,t2,0.2 / 200,mean_fdp,0.3163365057211226
+D,t2,0.2 / 200,above_q_2se,22.0
+D,t2,0.2 / 2000,configs,36.0
+D,t2,0.2 / 2000,mean_fdp,0.3504774797209281
+D,t2,0.2 / 2000,above_q_2se,26.0
+D,t3,0.01,configs,72.0
+D,t3,0.01,above,27.0
+D,t3,0.05,configs,72.0
+D,t3,0.05,above,28.0
+D,t3,0.2,configs,72.0
+D,t3,0.2,above,22.0
+D,check,"q .05, noise 20: mean FDP",regenerated,0.03708123840097368
+D,check,"q .05, noise 200: mean FDP",regenerated,0.17631270449982195
+D,check,"q .05, noise 200: configurations above q + 2 SE",regenerated,28.0
+E,t1,global_equal / 0.01,contrast_smallest,0.46111111111111114
+E,t1,global_equal / 0.01,raw_smallest,0.2435185185185185
+E,t1,global_equal / 0.01,mean_own_diff,0.0951543209876543
+E,t1,global_equal / 0.01,noise_diff,0.8500000000000001
+E,t1,global_equal / 0.01,higher,179.0
+E,t1,global_equal / 0.01,lower,6.0
+E,t1,global_equal / 0.01,tied,175.0
+E,t1,global_equal / 0.05,contrast_smallest,0.5046296296296297
+E,t1,global_equal / 0.05,raw_smallest,0.2833333333333333
+E,t1,global_equal / 0.05,mean_own_diff,0.08858024691358013
+E,t1,global_equal / 0.05,noise_diff,1.0222222222222221
+E,t1,global_equal / 0.05,higher,182.0
+E,t1,global_equal / 0.05,lower,9.0
+E,t1,global_equal / 0.05,tied,169.0
+E,t1,global_equal / 0.2,contrast_smallest,0.6083333333333333
+E,t1,global_equal / 0.2,raw_smallest,0.39259259259259255
+E,t1,global_equal / 0.2,mean_own_diff,0.08018518518518525
+E,t1,global_equal / 0.2,noise_diff,1.5916666666666668
+E,t1,global_equal / 0.2,higher,188.0
+E,t1,global_equal / 0.2,lower,16.0
+E,t1,global_equal / 0.2,tied,156.0
+E,t1,per_class_union / 0.01,contrast_smallest,0.4981481481481481
+E,t1,per_class_union / 0.01,raw_smallest,0.3185185185185185
+E,t1,per_class_union / 0.01,mean_own_diff,0.04759259259259252
+E,t1,per_class_union / 0.01,noise_diff,0.2416666666666667
+E,t1,per_class_union / 0.01,higher,155.0
+E,t1,per_class_union / 0.01,lower,18.0
+E,t1,per_class_union / 0.01,tied,187.0
+E,t1,per_class_union / 0.05,contrast_smallest,0.5814814814814814
+E,t1,per_class_union / 0.05,raw_smallest,0.37777777777777777
+E,t1,per_class_union / 0.05,mean_own_diff,0.06441358024691346
+E,t1,per_class_union / 0.05,noise_diff,-0.12222222222222223
+E,t1,per_class_union / 0.05,higher,168.0
+E,t1,per_class_union / 0.05,lower,18.0
+E,t1,per_class_union / 0.05,tied,174.0
+E,t1,per_class_union / 0.2,contrast_smallest,0.7037037037037037
+E,t1,per_class_union / 0.2,raw_smallest,0.49166666666666664
+E,t1,per_class_union / 0.2,mean_own_diff,0.0745679012345678
+E,t1,per_class_union / 0.2,noise_diff,3.26111111111111
+E,t1,per_class_union / 0.2,higher,186.0
+E,t1,per_class_union / 0.2,lower,22.0
+E,t1,per_class_union / 0.2,tied,152.0
+E,t2,global_equal / 0.01,gain_all,0.1680349794238683
+E,t2,global_equal / 0.01,share_outside_range,0.16944444444444445
+E,t2,global_equal / 0.01,gain_interpolated_only,0.15958132045088566
+E,t2,global_equal / 0.01,n,299.0
+E,t2,global_equal / 0.05,gain_all,0.18971998423387315
+E,t2,global_equal / 0.05,share_outside_range,0.2111111111111111
+E,t2,global_equal / 0.05,gain_interpolated_only,0.18649951053120067
+E,t2,global_equal / 0.05,n,284.0
+E,t2,global_equal / 0.2,gain_all,0.24789181497514834
+E,t2,global_equal / 0.2,share_outside_range,0.6083333333333333
+E,t2,global_equal / 0.2,gain_interpolated_only,0.22196176557878686
+E,t2,global_equal / 0.2,n,141.0
+E,t2,per_class_union / 0.01,gain_all,0.14150768213268214
+E,t2,per_class_union / 0.01,share_outside_range,0.3527777777777778
+E,t2,per_class_union / 0.01,gain_interpolated_only,0.16737476876961857
+E,t2,per_class_union / 0.01,n,233.0
+E,t2,per_class_union / 0.05,gain_all,0.19472821417265862
+E,t2,per_class_union / 0.05,share_outside_range,0.26944444444444443
+E,t2,per_class_union / 0.05,gain_interpolated_only,0.2112038081619831
+E,t2,per_class_union / 0.05,n,263.0
+E,t2,per_class_union / 0.2,gain_all,0.24698917000516588
+E,t2,per_class_union / 0.2,share_outside_range,0.6472222222222223
+E,t2,per_class_union / 0.2,gain_interpolated_only,0.2298730628317913
+E,t2,per_class_union / 0.2,n,127.0
+E,check,global q 0.01 contrast,regenerated,0.46111111111111114
+E,check,global q 0.01 raw,regenerated,0.2435185185185185
+E,check,per-class q 0.01 contrast,regenerated,0.4981481481481481
+E,check,per-class q 0.01 raw,regenerated,0.3185185185185185
+E,check,global q 0.01 matched-noise gain,regenerated,0.1680349794238683
+E,check,"global q 0.01 matched-noise gain, interpolated only",regenerated,0.15958132045088566
+E,check,global q 0.05 contrast,regenerated,0.5046296296296297
+E,check,global q 0.05 raw,regenerated,0.2833333333333333
+E,check,per-class q 0.05 contrast,regenerated,0.5814814814814814
+E,check,per-class q 0.05 raw,regenerated,0.37777777777777777
+E,check,global q 0.05 matched-noise gain,regenerated,0.18971998423387315
+E,check,"global q 0.05 matched-noise gain, interpolated only",regenerated,0.18649951053120067
+E,check,global q 0.2 contrast,regenerated,0.6083333333333333
+E,check,global q 0.2 raw,regenerated,0.39259259259259255
+E,check,per-class q 0.2 contrast,regenerated,0.7037037037037037
+E,check,per-class q 0.2 raw,regenerated,0.49166666666666664
+E,check,global q 0.2 matched-noise gain,regenerated,0.24789181497514834
+E,check,"global q 0.2 matched-noise gain, interpolated only",regenerated,0.22196176557878686
+E,check,"global, contrast higher: lowest over q",regenerated,179.0
+E,check,"global, contrast higher: highest over q",regenerated,188.0
+E,check,"global, contrast lower: lowest over q",regenerated,6.0
+E,check,"global, contrast lower: highest over q",regenerated,16.0
+E,check,global mean own recall difference: lowest,regenerated,0.08018518518518525
+E,check,global mean own recall difference: highest,regenerated,0.0951543209876543
+E,check,global noise difference: lowest,regenerated,0.8500000000000001
+E,check,global noise difference: highest,regenerated,1.5916666666666668
+E,check,matched size q .05 contrast,regenerated,0.5777777777777777
+E,check,matched size q .05 raw,regenerated,0.3675925925925925
+E,check,raw fallback rate,regenerated,0.24722222222222223
+F,t1,ecoli,dF1_xgb,0.0
+F,t1,ecoli,dF1_rf,0.0
+F,t1,ecoli,dF1_lr,0.0
+F,t1,ecoli,k_contrast,5.0
+F,t1,ecoli,k_raw,5.0
+F,t1,ecoli,median_jaccard,1.0
+F,t1,ecoli,nogueira_contrast,1.0
+F,t1,ecoli,nogueira_raw,1.0
+F,t1,yeast,dF1_xgb,0.0
+F,t1,yeast,dF1_rf,0.0
+F,t1,yeast,dF1_lr,0.0
+F,t1,yeast,k_contrast,7.0
+F,t1,yeast,k_raw,7.0
+F,t1,yeast,median_jaccard,1.0
+F,t1,yeast,nogueira_contrast,1.0
+F,t1,yeast,nogueira_raw,1.0
+F,t1,wine-quality-red,dF1_xgb,-0.004788097138152203
+F,t1,wine-quality-red,dF1_rf,0.0012817862782017464
+F,t1,wine-quality-red,dF1_lr,0.009190549239987467
+F,t1,wine-quality-red,k_contrast,5.7
+F,t1,wine-quality-red,k_raw,5.7
+F,t1,wine-quality-red,median_jaccard,0.6904761904761905
+F,t1,wine-quality-red,nogueira_contrast,0.6318364044282614
+F,t1,wine-quality-red,nogueira_raw,0.5832873588583618
+F,t1,anneal,dF1_xgb,-0.0013741655269070563
+F,t1,anneal,dF1_rf,-0.0036641157068201258
+F,t1,anneal,dF1_lr,-0.0007894052372583449
+F,t1,anneal,k_contrast,14.2
+F,t1,anneal,k_raw,15.0
+F,t1,anneal,median_jaccard,0.9017857142857143
+F,t1,anneal,nogueira_contrast,0.9315941467821822
+F,t1,anneal,nogueira_raw,0.9483430799220273
+F,t1,dermatology,dF1_xgb,-0.001524562394127571
+F,t1,dermatology,dF1_rf,0.0015025280335176916
+F,t1,dermatology,dF1_lr,0.006194357900405012
+F,t1,dermatology,k_contrast,45.8
+F,t1,dermatology,k_raw,42.6
+F,t1,dermatology,median_jaccard,0.8721088435374149
+F,t1,dermatology,nogueira_contrast,0.8014823420127903
+F,t1,dermatology,nogueira_raw,0.7842977860382058
+F,t1,wine-quality-white,dF1_xgb,0.006009553267331935
+F,t1,wine-quality-white,dF1_rf,-0.008949144974267964
+F,t1,wine-quality-white,dF1_lr,0.0022771561097685855
+F,t1,wine-quality-white,k_contrast,9.7
+F,t1,wine-quality-white,k_raw,10.4
+F,t1,wine-quality-white,median_jaccard,0.8590909090909091
+F,t1,wine-quality-white,nogueira_contrast,0.5250682879548862
+F,t1,wine-quality-white,nogueira_raw,0.0990028490028495
+F,t1,cardiotocography,dF1_xgb,0.0014025028966454522
+F,t1,cardiotocography,dF1_rf,0.0006111112036331079
+F,t1,cardiotocography,dF1_lr,-0.0007802403507608524
+F,t1,cardiotocography,k_contrast,21.6
+F,t1,cardiotocography,k_raw,21.3
+F,t1,cardiotocography,median_jaccard,0.8695652173913043
+F,t1,cardiotocography,nogueira_contrast,0.9092229484386347
+F,t1,cardiotocography,nogueira_raw,0.6863060243341934
+F,t1,arrhythmia,dF1_xgb,0.00038416167065824514
+F,t1,arrhythmia,dF1_rf,0.0030593601315048735
+F,t1,arrhythmia,dF1_lr,0.013332140655585745
+F,t1,arrhythmia,k_contrast,60.3
+F,t1,arrhythmia,k_raw,42.7
+F,t1,arrhythmia,median_jaccard,0.6574614065180102
+F,t1,arrhythmia,nogueira_contrast,0.6407248482284773
+F,t1,arrhythmia,nogueira_raw,0.679633981057897
+F,t1,allbp,dF1_xgb,0.006706817557540434
+F,t1,allbp,dF1_rf,-0.0010215372330260042
+F,t1,allbp,dF1_lr,0.0033556446593238087
+F,t1,allbp,k_contrast,7.6
+F,t1,allbp,k_raw,7.8
+F,t1,allbp,median_jaccard,0.8660714285714286
+F,t1,allbp,nogueira_contrast,0.7924228675136116
+F,t1,allbp,nogueira_raw,0.7702297702297702
+F,t1,shuttle,dF1_xgb,2.337735414636999e-05
+F,t1,shuttle,dF1_rf,0.0
+F,t1,shuttle,dF1_lr,0.0012552090897103296
+F,t1,shuttle,k_contrast,7.4
+F,t1,shuttle,k_raw,6.9
+F,t1,shuttle,median_jaccard,0.9375
+F,t1,shuttle,nogueira_contrast,0.6452702702702702
+F,t1,shuttle,nogueira_raw,0.937888198757764
+F,t1,micro-mass,dF1_xgb,0.002823804583415357
+F,t1,micro-mass,dF1_rf,-0.0014444411909929622
+F,t1,micro-mass,dF1_lr,-0.004862006091528981
+F,t1,micro-mass,k_contrast,389.9
+F,t1,micro-mass,k_raw,364.4
+F,t1,micro-mass,median_jaccard,0.7729982656453245
+F,t1,micro-mass,nogueira_contrast,0.7549091372900265
+F,t1,micro-mass,nogueira_raw,0.6858877721091442
+F,t1,dna,dF1_xgb,-0.00345642778416122
+F,t1,dna,dF1_rf,0.0011652398858397195
+F,t1,dna,dF1_lr,0.00582488173301543
+F,t1,dna,k_contrast,95.1
+F,t1,dna,k_raw,68.7
+F,t1,dna,median_jaccard,0.6905227161700049
+F,t1,dna,nogueira_contrast,0.7575419806057402
+F,t1,dna,nogueira_raw,0.7407595624892879
+F,t1,gas-drift,dF1_xgb,0.00015498275777969805
+F,t1,gas-drift,dF1_rf,-0.00022321343739317712
+F,t1,gas-drift,dF1_lr,9.311874605266723e-05
+F,t1,gas-drift,k_contrast,122.5
+F,t1,gas-drift,k_raw,119.8
+F,t1,gas-drift,median_jaccard,0.9437741935483871
+F,t1,gas-drift,nogueira_contrast,0.8163512677798392
+F,t1,gas-drift,nogueira_raw,0.4469554044455306
+F,t1,GCM,dF1_xgb,-0.04428270142555851
+F,t1,GCM,dF1_rf,-0.03747038675610115
+F,t1,GCM,dF1_lr,-0.018452380952380887
+F,t1,GCM,k_contrast,31.9
+F,t1,GCM,k_raw,28.5
+F,t1,GCM,median_jaccard,0.8840336134453781
+F,t1,GCM,nogueira_contrast,0.47474929548567013
+F,t1,GCM,nogueira_raw,0.49266710906070765
+F,t1,fars,dF1_xgb,5.1575646770274375e-05
+F,t1,fars,dF1_rf,-4.1193179199705554e-05
+F,t1,fars,dF1_lr,-0.0006187815965971177
+F,t1,fars,k_contrast,37.1
+F,t1,fars,k_raw,44.2
+F,t1,fars,median_jaccard,0.725334448160535
+F,t1,fars,nogueira_contrast,0.804242658724803
+F,t1,fars,nogueira_raw,0.7275941243719437
+F,t1,KDDCup99,dF1_xgb,0.006346303689707455
+F,t1,KDDCup99,dF1_rf,-0.0070689068140051825
+F,t1,KDDCup99,dF1_lr,-0.002515918439329856
+F,t1,KDDCup99,k_contrast,55.1
+F,t1,KDDCup99,k_raw,55.3
+F,t1,KDDCup99,median_jaccard,0.9464285714285714
+F,t1,KDDCup99,nogueira_contrast,0.9359451600238802
+F,t1,KDDCup99,nogueira_raw,0.9174803793033953
+F,t1,covertype,dF1_xgb,-0.000403193938767199
+F,t1,covertype,dF1_rf,0.004117791725532505
+F,t1,covertype,dF1_lr,-0.000510838465560659
+F,t1,covertype,k_contrast,46.3
+F,t1,covertype,k_raw,46.3
+F,t1,covertype,median_jaccard,0.9368351063829787
+F,t1,covertype,nogueira_contrast,0.934949884860275
+F,t1,covertype,nogueira_raw,0.9194834239179628
+F,check,xgb median,regenerated,2.337735414636999e-05
+F,check,xgb mean,regenerated,-0.0018780040460987376
+F,check,xgb Wilcoxon p,regenerated,0.803955078125
+F,check,rf median,regenerated,0.0
+F,check,rf mean,regenerated,-0.0028320660019750957
+F,check,rf Wilcoxon p,regenerated,0.5416259765625
+F,check,lr median,regenerated,0.0
+F,check,lr mean,regenerated,0.0007643227647313145
+F,check,lr Wilcoxon p,regenerated,0.48870849609375
+F,check,"GCM contrast minus raw, xgb",regenerated,0.04428270142555851
+F,check,"GCM contrast minus raw, rf",regenerated,0.03747038675610115
+F,check,"GCM contrast minus raw, lr",regenerated,0.018452380952380887
+F,check,median Jaccard,regenerated,0.8721088435374149
+F,check,Jaccard minimum,regenerated,0.6574614065180102
+F,check,Jaccard maximum,regenerated,1.0
+F,check,"median size, contrast",regenerated,31.9
+F,check,"median size, raw",regenerated,28.5
+F,check,"Nogueira raw minus contrast, median",regenerated,-0.01718455597458457
+F,check,"contrast more stable, datasets",regenerated,11.0
+F,check,"raw more stable, datasets",regenerated,4.0
+F,check,Nogueira p,regenerated,0.072998046875
+F,check,wine-white contrast Nogueira,regenerated,0.5250682879548862
+F,check,wine-white raw Nogueira,regenerated,0.0990028490028495
+F,check,gas-drift contrast Nogueira,regenerated,0.8163512677798392
+F,check,gas-drift raw Nogueira,regenerated,0.4469554044455306
+F,check,shuttle contrast Nogueira,regenerated,0.6452702702702702
+F,check,shuttle raw Nogueira,regenerated,0.937888198757764
+F,check,"raw fallback, class-folds",regenerated,79.0
+F,check,"raw fallback, denominator",regenerated,1380.0
+G,t1,cs_svf_global,size,18.791666666666668
+G,t1,cs_svf_global,smallest,0.5046296296296295
+G,t1,cs_svf_global,noise,1.8055555555555556
+G,t1,anova,size,18.791666666666668
+G,t1,anova,smallest,0.5092592592592594
+G,t1,anova,noise,1.5833333333333333
+G,t1,anova,cs_higher,52.0
+G,t1,anova,cs_lower,60.0
+G,t1,shap_topk,size,18.791666666666668
+G,t1,shap_topk,smallest,0.4092592592592592
+G,t1,shap_topk,noise,2.9916666666666667
+G,t1,shap_topk,cs_higher,119.0
+G,t1,shap_topk,cs_lower,38.0
+G,t1,gain,size,18.791666666666668
+G,t1,gain,smallest,0.4435185185185185
+G,t1,gain,noise,6.905555555555556
+G,t1,gain,cs_higher,124.0
+G,t1,gain,cs_lower,76.0
+G,t1,mrmr,size,18.791666666666668
+G,t1,mrmr,smallest,0.30092592592592593
+G,t1,mrmr,noise,4.1305555555555555
+G,t1,mrmr,cs_higher,181.0
+G,t1,mrmr,cs_lower,24.0
+G,t2,anova,20,0.5277777777777778
+G,t2,anova,200,0.4907407407407407
+G,t2,gain,20,0.548148148148148
+G,t2,gain,200,0.3388888888888889
+G,t2,mrmr,20,0.3907407407407407
+G,t2,mrmr,200,0.2111111111111111
+G,t2,shap_topk,20,0.4777777777777778
+G,t2,shap_topk,200,0.34074074074074073
+G,t2,cs_svf_global,20,0.548148148148148
+G,t2,cs_svf_global,200,0.46111111111111114
+G,t3,anova,n_selected,24.644444444444446
+G,t3,anova,n_noise_selected,6.927777777777778
+G,t3,anova,mean_own_recall,0.7801543209876544
+G,t3,boruta,n_selected,15.072222222222223
+G,t3,boruta,n_noise_selected,0.9444444444444444
+G,t3,boruta,mean_own_recall,0.617037037037037
+G,t3,gain,n_selected,38.69444444444444
+G,t3,gain,n_noise_selected,22.019444444444446
+G,t3,gain,mean_own_recall,0.6951543209876543
+G,t3,mrmr,n_selected,28.644444444444446
+G,t3,mrmr,n_noise_selected,12.477777777777778
+G,t3,mrmr,mean_own_recall,0.7026851851851852
+G,t3,shap_topk,n_selected,24.1
+G,t3,shap_topk,n_noise_selected,7.802777777777778
+G,t3,shap_topk,mean_own_recall,0.7043209876543209
+G,check,anova smallest,regenerated,0.5092592592592594
+G,check,anova noise,regenerated,1.5833333333333333
+G,check,"CS-SVF higher than anova, cells",regenerated,52.0
+G,check,"CS-SVF lower than anova, cells",regenerated,60.0
+G,check,shap_topk smallest,regenerated,0.4092592592592592
+G,check,shap_topk noise,regenerated,2.9916666666666667
+G,check,"CS-SVF higher than shap_topk, cells",regenerated,119.0
+G,check,"CS-SVF lower than shap_topk, cells",regenerated,38.0
+G,check,gain smallest,regenerated,0.4435185185185185
+G,check,gain noise,regenerated,6.905555555555556
+G,check,"CS-SVF higher than gain, cells",regenerated,124.0
+G,check,"CS-SVF lower than gain, cells",regenerated,76.0
+G,check,mrmr smallest,regenerated,0.30092592592592593
+G,check,mrmr noise,regenerated,4.1305555555555555
+G,check,"CS-SVF higher than mrmr, cells",regenerated,181.0
+G,check,"CS-SVF lower than mrmr, cells",regenerated,24.0
+G,check,mean size q .05,regenerated,18.791666666666668
+G,check,cs_svf_global smallest,regenerated,0.5046296296296295
+G,check,cs_svf_global noise,regenerated,1.8055555555555556
+G,check,"cs_svf_global recall, noise 20",regenerated,0.548148148148148
+G,check,"cs_svf_global recall, noise 200",regenerated,0.46111111111111114
+G,check,"shap_topk recall, noise 20",regenerated,0.4777777777777778
+G,check,"shap_topk recall, noise 200",regenerated,0.34074074074074073
+G,check,"gain recall, noise 20",regenerated,0.548148148148148
+G,check,"gain recall, noise 200",regenerated,0.3388888888888889
+G,check,Boruta own-size noise,regenerated,0.9444444444444444
+G,check,Boruta own-size size,regenerated,15.072222222222223
+G,check,Boruta mean own recall,regenerated,0.617037037037037
+G,check,cs_svf_global mean own recall q .05,regenerated,0.7384259259259258
+G,check,inner-CV rankers' noise: lowest,regenerated,6.927777777777778
+G,check,inner-CV rankers' noise: highest,regenerated,22.019444444444446
+H,t1,median_retained_fraction,powershap,0.2797563261480787
+H,t1,median_retained_fraction,cs_svf_global,0.6298701298701299
+H,t1,median_retained_fraction,shap_topk,0.5550887021475257
+H,t1,datasets,powershap,22.0
+H,t1,datasets,cs_svf_global,22.0
+H,t1,datasets,shap_topk,22.0
+H,check,powershap retained fraction,regenerated,0.2797563261480787
+H,check,cs_svf_global retained fraction,regenerated,0.6298701298701299
+H,check,shap_topk retained fraction,regenerated,0.5550887021475257
+H,t2,GCM,xgb_diff,-0.11005153576582144
+H,t2,GCM,k_powershap,11.0
+H,t2,GCM,k_cs_svf_global,33.0
+H,t2,GCM,p,16063.0
+H,t2,micro-mass,xgb_diff,-0.10220643102765536
+H,t2,micro-mass,k_powershap,38.0
+H,t2,micro-mass,k_cs_svf_global,392.0
+H,t2,micro-mass,p,1300.0
+H,t2,dermatology,xgb_diff,-0.08789073895996258
+H,t2,dermatology,k_powershap,9.0
+H,t2,dermatology,k_cs_svf_global,47.0
+H,t2,dermatology,p,130.0
+H,t2,arrhythmia,xgb_diff,-0.08205497998576006
+H,t2,arrhythmia,k_powershap,8.5
+H,t2,arrhythmia,k_cs_svf_global,54.0
+H,t2,arrhythmia,p,337.0
+H,t2,KDDCup99,xgb_diff,-0.08108031882185751
+H,t2,KDDCup99,k_powershap,17.0
+H,t2,KDDCup99,k_cs_svf_global,55.0
+H,t2,KDDCup99,p,119.0
+H,t2,first-order-theorem-proving,xgb_diff,-0.07696189432407385
+H,t2,first-order-theorem-proving,k_powershap,3.5
+H,t2,first-order-theorem-proving,k_cs_svf_global,50.0
+H,t2,first-order-theorem-proving,p,51.0
+H,t2,yeast,xgb_diff,-0.06479101012627486
+H,t2,yeast,k_powershap,5.0
+H,t2,yeast,k_cs_svf_global,7.0
+H,t2,yeast,p,8.0
+H,t2,anneal,xgb_diff,-0.06438283723297444
+H,t2,anneal,k_powershap,5.0
+H,t2,anneal,k_cs_svf_global,14.0
+H,t2,anneal,p,53.0
+H,t2,fars,xgb_diff,-0.045024894911090185
+H,t2,fars,k_powershap,6.5
+H,t2,fars,k_cs_svf_global,36.0
+H,t2,fars,p,106.0
+I,t1,cs_svf_global,xgb,-0.043222095364952584
+I,t1,cs_svf_global,rf,-0.042401725258867984
+I,t1,cs_svf_global,lr,-0.14114821686250256
+I,t1,cs_svf_global,median_k,33.0
+I,t1,shap_topk,xgb,0.0012703566274995248
+I,t1,shap_topk,rf,0.008026854098282743
+I,t1,shap_topk,lr,-0.04765048443619879
+I,t1,shap_topk,median_k,804.0
+I,t1,shap_topk@eq,xgb,-0.07511242725528444
+I,t1,shap_topk@eq,rf,-0.08595059702202557
+I,t1,shap_topk@eq,lr,-0.15872139764996895
+I,t1,shap_topk@eq,median_k,33.0
+I,t1,cs_svf_rank,xgb,-0.002794348508634359
+I,t1,cs_svf_rank,rf,0.031363200291771864
+I,t1,cs_svf_rank,lr,0.020552978767264474
+I,t1,cs_svf_rank,median_k,804.0
+I,check,"cs_svf_global minus all, xgb",regenerated,-0.043222095364952584
+I,check,"cs_svf_global minus all, rf",regenerated,-0.042401725258867984
+I,check,"cs_svf_global minus all, lr",regenerated,-0.14114821686250256
+J,t1,overall,k_shap_topk,23.0
+J,t1,overall,frac_shap_topk,0.5550887021475257
+J,t1,overall,n_shap_topk,22.0
+J,t1,overall,k_cs_svf_global,27.5
+J,t1,overall,frac_cs_svf_global,0.6298701298701299
+J,t1,overall,n_cs_svf_global,22.0
+J,t1,wide,k_shap_topk,166.0
+J,t1,wide,frac_shap_topk,0.15029761904761907
+J,t1,wide,n_shap_topk,4.0
+J,t1,wide,k_cs_svf_global,72.75
+J,t1,wide,frac_cs_svf_global,0.20744047619047618
+J,t1,wide,n_cs_svf_global,4.0
+J,t1,other,k_shap_topk,17.25
+J,t1,other,frac_shap_topk,0.665909090909091
+J,t1,other,n_shap_topk,18.0
+J,t1,other,k_cs_svf_global,15.0
+J,t1,other,frac_cs_svf_global,0.8263888888888888
+J,t1,other,n_cs_svf_global,18.0
+J,check,"overall median k, shap_topk",regenerated,23.0
+J,check,"overall retained fraction, shap_topk",regenerated,0.5550887021475257
+J,check,"overall median k, cs_svf_global",regenerated,27.5
+J,check,"overall retained fraction, cs_svf_global",regenerated,0.6298701298701299
+J,check,"wide retained fraction, shap_topk",regenerated,0.15029761904761907
+J,check,"wide retained fraction, cs_svf_global",regenerated,0.20744047619047618
+J,check,"other retained fraction, shap_topk",regenerated,0.665909090909091
+J,check,"other retained fraction, cs_svf_global",regenerated,0.8263888888888888
+K,check,loss counts differing from `wins_ties_losses.csv`,regenerated,0.0
+L,t1,anneal / xgb,shap_select,0.5980410532435881
+L,t1,anneal / xgb,shap_select_val50,0.6907479414453404
+L,t1,anneal / xgb,cs_svf_global,0.9348584408932312
+L,t1,anneal / xgb,k_shap_select,3.0
+L,t1,anneal / xgb,k_shap_select_val50,3.5
+L,t1,anneal / xgb,k_cs_svf_global,14.0
+L,t1,anneal / xgb,folds_shap_select,10.0
+L,t1,anneal / xgb,folds_shap_select_val50,10.0
+L,t1,page-blocks / xgb,shap_select,0.8555139429569258
+L,t1,page-blocks / xgb,shap_select_val50,0.8577877561534777
+L,t1,page-blocks / xgb,cs_svf_global,0.8491455771411944
+L,t1,page-blocks / xgb,k_shap_select,6.0
+L,t1,page-blocks / xgb,k_shap_select_val50,7.5
+L,t1,page-blocks / xgb,k_cs_svf_global,10.0
+L,t1,page-blocks / xgb,folds_shap_select,10.0
+L,t1,page-blocks / xgb,folds_shap_select_val50,10.0
+L,t1,ecoli / xgb,shap_select,0.5463137069431653
+L,t1,ecoli / xgb,shap_select_val50,0.7682236391619895
+L,t1,ecoli / xgb,cs_svf_global,0.8236000846954153
+L,t1,ecoli / xgb,k_shap_select,2.0
+L,t1,ecoli / xgb,k_shap_select_val50,4.0
+L,t1,ecoli / xgb,k_cs_svf_global,5.0
+L,t1,ecoli / xgb,folds_shap_select,10.0
+L,t1,ecoli / xgb,folds_shap_select_val50,10.0
+L,t1,yeast / xgb,shap_select,0.4013303806539505
+L,t1,yeast / xgb,shap_select_val50,0.516423214125248
+L,t1,yeast / xgb,cs_svf_global,0.5258378383991137
+L,t1,yeast / xgb,k_shap_select,4.0
+L,t1,yeast / xgb,k_shap_select_val50,6.0
+L,t1,yeast / xgb,k_cs_svf_global,7.0
+L,t1,yeast / xgb,folds_shap_select,10.0
+L,t1,yeast / xgb,folds_shap_select_val50,10.0
+L,t1,cardiotocography / xgb,shap_select,0.8297407198709174
+L,t1,cardiotocography / xgb,shap_select_val50,0.8706932578985672
+L,t1,cardiotocography / xgb,cs_svf_global,0.8821370175570001
+L,t1,cardiotocography / xgb,k_shap_select,8.0
+L,t1,cardiotocography / xgb,k_shap_select_val50,12.0
+L,t1,cardiotocography / xgb,k_cs_svf_global,22.0
+L,t1,cardiotocography / xgb,folds_shap_select,10.0
+L,t1,cardiotocography / xgb,folds_shap_select_val50,10.0
+L,t1,wine-quality-white / xgb,shap_select,0.4856262139106754
+L,t1,wine-quality-white / xgb,shap_select_val50,0.4918250298899739
+L,t1,wine-quality-white / xgb,cs_svf_global,0.48836575809303484
+L,t1,wine-quality-white / xgb,k_shap_select,7.0
+L,t1,wine-quality-white / xgb,k_shap_select_val50,8.5
+L,t1,wine-quality-white / xgb,k_cs_svf_global,10.0
+L,t1,wine-quality-white / xgb,folds_shap_select,10.0
+L,t1,wine-quality-white / xgb,folds_shap_select_val50,10.0
+L,t1,thyroid-new / xgb,shap_select,0.809224699253836
+L,t1,thyroid-new / xgb,shap_select_val50,0.8823194906134131
+L,t1,thyroid-new / xgb,cs_svf_global,0.9248690346828342
+L,t1,thyroid-new / xgb,k_shap_select,1.0
+L,t1,thyroid-new / xgb,k_shap_select_val50,2.0
+L,t1,thyroid-new / xgb,k_cs_svf_global,5.0
+L,t1,thyroid-new / xgb,folds_shap_select,10.0
+L,t1,thyroid-new / xgb,folds_shap_select_val50,10.0
+L,t1,wine-quality-red / xgb,shap_select,0.3412081534010537
+L,t1,wine-quality-red / xgb,shap_select_val50,0.37290339355513324
+L,t1,wine-quality-red / xgb,cs_svf_global,0.3789963632529253
+L,t1,wine-quality-red / xgb,k_shap_select,3.0
+L,t1,wine-quality-red / xgb,k_shap_select_val50,5.0
+L,t1,wine-quality-red / xgb,k_cs_svf_global,6.0
+L,t1,wine-quality-red / xgb,folds_shap_select,10.0
+L,t1,wine-quality-red / xgb,folds_shap_select_val50,10.0
+L,t1,anneal / rf,shap_select,0.5844102637337675
+L,t1,anneal / rf,shap_select_val50,0.6862531984149098
+L,t1,anneal / rf,cs_svf_global,0.9101786950314983
+L,t1,anneal / rf,k_shap_select,3.0
+L,t1,anneal / rf,k_shap_select_val50,3.5
+L,t1,anneal / rf,k_cs_svf_global,14.0
+L,t1,anneal / rf,folds_shap_select,10.0
+L,t1,anneal / rf,folds_shap_select_val50,10.0
+L,t1,page-blocks / rf,shap_select,0.8458841025978158
+L,t1,page-blocks / rf,shap_select_val50,0.842093607364766
+L,t1,page-blocks / rf,cs_svf_global,0.8419735358658673
+L,t1,page-blocks / rf,k_shap_select,6.0
+L,t1,page-blocks / rf,k_shap_select_val50,7.5
+L,t1,page-blocks / rf,k_cs_svf_global,10.0
+L,t1,page-blocks / rf,folds_shap_select,10.0
+L,t1,page-blocks / rf,folds_shap_select_val50,10.0
+L,t1,ecoli / rf,shap_select,0.557797023435356
+L,t1,ecoli / rf,shap_select_val50,0.7598804013385446
+L,t1,ecoli / rf,cs_svf_global,0.8285296844972947
+L,t1,ecoli / rf,k_shap_select,2.0
+L,t1,ecoli / rf,k_shap_select_val50,4.0
+L,t1,ecoli / rf,k_cs_svf_global,5.0
+L,t1,ecoli / rf,folds_shap_select,10.0
+L,t1,ecoli / rf,folds_shap_select_val50,10.0
+L,t1,yeast / rf,shap_select,0.3980100809553039
+L,t1,yeast / rf,shap_select_val50,0.5190199060929495
+L,t1,yeast / rf,cs_svf_global,0.5335061181072733
+L,t1,yeast / rf,k_shap_select,4.0
+L,t1,yeast / rf,k_shap_select_val50,6.0
+L,t1,yeast / rf,k_cs_svf_global,7.0
+L,t1,yeast / rf,folds_shap_select,10.0
+L,t1,yeast / rf,folds_shap_select_val50,10.0
+L,t1,cardiotocography / rf,shap_select,0.8266251335363751
+L,t1,cardiotocography / rf,shap_select_val50,0.8589031548188988
+L,t1,cardiotocography / rf,cs_svf_global,0.8746589656976408
+L,t1,cardiotocography / rf,k_shap_select,8.0
+L,t1,cardiotocography / rf,k_shap_select_val50,12.0
+L,t1,cardiotocography / rf,k_cs_svf_global,22.0
+L,t1,cardiotocography / rf,folds_shap_select,10.0
+L,t1,cardiotocography / rf,folds_shap_select_val50,10.0
+L,t1,wine-quality-white / rf,shap_select,0.494311200311394
+L,t1,wine-quality-white / rf,shap_select_val50,0.4909401484487207
+L,t1,wine-quality-white / rf,cs_svf_global,0.5035237376827533
+L,t1,wine-quality-white / rf,k_shap_select,7.0
+L,t1,wine-quality-white / rf,k_shap_select_val50,8.5
+L,t1,wine-quality-white / rf,k_cs_svf_global,10.0
+L,t1,wine-quality-white / rf,folds_shap_select,10.0
+L,t1,wine-quality-white / rf,folds_shap_select_val50,10.0
+L,t1,thyroid-new / rf,shap_select,0.8144976123887135
+L,t1,thyroid-new / rf,shap_select_val50,0.8858655331577172
+L,t1,thyroid-new / rf,cs_svf_global,0.9607672273360339
+L,t1,thyroid-new / rf,k_shap_select,1.0
+L,t1,thyroid-new / rf,k_shap_select_val50,2.0
+L,t1,thyroid-new / rf,k_cs_svf_global,5.0
+L,t1,thyroid-new / rf,folds_shap_select,10.0
+L,t1,thyroid-new / rf,folds_shap_select_val50,10.0
+L,t1,wine-quality-red / rf,shap_select,0.3524193186458991
+L,t1,wine-quality-red / rf,shap_select_val50,0.3893017558696145
+L,t1,wine-quality-red / rf,cs_svf_global,0.4023555821298614
+L,t1,wine-quality-red / rf,k_shap_select,3.0
+L,t1,wine-quality-red / rf,k_shap_select_val50,5.0
+L,t1,wine-quality-red / rf,k_cs_svf_global,6.0
+L,t1,wine-quality-red / rf,folds_shap_select,10.0
+L,t1,wine-quality-red / rf,folds_shap_select_val50,10.0
+L,t1,anneal / lr,shap_select,0.28114083985039506
+L,t1,anneal / lr,shap_select_val50,0.3653511781608906
+L,t1,anneal / lr,cs_svf_global,0.7294308752791905
+L,t1,anneal / lr,k_shap_select,3.0
+L,t1,anneal / lr,k_shap_select_val50,3.5
+L,t1,anneal / lr,k_cs_svf_global,14.0
+L,t1,anneal / lr,folds_shap_select,10.0
+L,t1,anneal / lr,folds_shap_select_val50,10.0
+L,t1,page-blocks / lr,shap_select,0.6582175330155274
+L,t1,page-blocks / lr,shap_select_val50,0.6848651093849839
+L,t1,page-blocks / lr,cs_svf_global,0.6921817126579636
+L,t1,page-blocks / lr,k_shap_select,6.0
+L,t1,page-blocks / lr,k_shap_select_val50,7.5
+L,t1,page-blocks / lr,k_cs_svf_global,10.0
+L,t1,page-blocks / lr,folds_shap_select,10.0
+L,t1,page-blocks / lr,folds_shap_select_val50,10.0
+L,t1,ecoli / lr,shap_select,0.5414751076001676
+L,t1,ecoli / lr,shap_select_val50,0.7856194087988106
+L,t1,ecoli / lr,cs_svf_global,0.8430490656459835
+L,t1,ecoli / lr,k_shap_select,2.0
+L,t1,ecoli / lr,k_shap_select_val50,4.0
+L,t1,ecoli / lr,k_cs_svf_global,5.0
+L,t1,ecoli / lr,folds_shap_select,10.0
+L,t1,ecoli / lr,folds_shap_select_val50,10.0
+L,t1,yeast / lr,shap_select,0.39547747617851076
+L,t1,yeast / lr,shap_select_val50,0.4650142666993878
+L,t1,yeast / lr,cs_svf_global,0.46477740954174385
+L,t1,yeast / lr,k_shap_select,4.0
+L,t1,yeast / lr,k_shap_select_val50,6.0
+L,t1,yeast / lr,k_cs_svf_global,7.0
+L,t1,yeast / lr,folds_shap_select,10.0
+L,t1,yeast / lr,folds_shap_select_val50,10.0
+L,t1,cardiotocography / lr,shap_select,0.6972384480881556
+L,t1,cardiotocography / lr,shap_select_val50,0.747134426084912
+L,t1,cardiotocography / lr,cs_svf_global,0.7569699093674249
+L,t1,cardiotocography / lr,k_shap_select,8.0
+L,t1,cardiotocography / lr,k_shap_select_val50,12.0
+L,t1,cardiotocography / lr,k_cs_svf_global,22.0
+L,t1,cardiotocography / lr,folds_shap_select,10.0
+L,t1,cardiotocography / lr,folds_shap_select_val50,10.0
+L,t1,wine-quality-white / lr,shap_select,0.24659671706178982
+L,t1,wine-quality-white / lr,shap_select_val50,0.24279713297748748
+L,t1,wine-quality-white / lr,cs_svf_global,0.24832168803259408
+L,t1,wine-quality-white / lr,k_shap_select,7.0
+L,t1,wine-quality-white / lr,k_shap_select_val50,8.5
+L,t1,wine-quality-white / lr,k_cs_svf_global,10.0
+L,t1,wine-quality-white / lr,folds_shap_select,10.0
+L,t1,wine-quality-white / lr,folds_shap_select_val50,10.0
+L,t1,thyroid-new / lr,shap_select,0.8223873962927039
+L,t1,thyroid-new / lr,shap_select_val50,0.9019284200862199
+L,t1,thyroid-new / lr,cs_svf_global,0.9603775529678558
+L,t1,thyroid-new / lr,k_shap_select,1.0
+L,t1,thyroid-new / lr,k_shap_select_val50,2.0
+L,t1,thyroid-new / lr,k_cs_svf_global,5.0
+L,t1,thyroid-new / lr,folds_shap_select,10.0
+L,t1,thyroid-new / lr,folds_shap_select_val50,10.0
+L,t1,wine-quality-red / lr,shap_select,0.24883884105327767
+L,t1,wine-quality-red / lr,shap_select_val50,0.26294099268583515
+L,t1,wine-quality-red / lr,cs_svf_global,0.26036246153713904
+L,t1,wine-quality-red / lr,k_shap_select,3.0
+L,t1,wine-quality-red / lr,k_shap_select_val50,5.0
+L,t1,wine-quality-red / lr,k_cs_svf_global,6.0
+L,t1,wine-quality-red / lr,folds_shap_select,10.0
+L,t1,wine-quality-red / lr,folds_shap_select_val50,10.0
+L,check,ecoli default xgb,regenerated,0.5463137069431653
+L,check,ecoli val50 xgb,regenerated,0.7682236391619895
+L,check,yeast default xgb,regenerated,0.4013303806539505
+L,check,yeast val50 xgb,regenerated,0.516423214125248
+L,check,anneal default xgb,regenerated,0.5980410532435881
+L,check,anneal val50 xgb,regenerated,0.6907479414453404
+L,check,thyroid-new default xgb,regenerated,0.809224699253836
+L,check,thyroid-new val50 xgb,regenerated,0.8823194906134131
+L,check,cardiotocography default xgb,regenerated,0.8297407198709174
+L,check,cardiotocography val50 xgb,regenerated,0.8706932578985672
+M,t1,"synthetic / K 3, IR 10 / ",p,32.0
+M,t1,"synthetic / K 3, IR 10 / ",features_nonzero,32.0
+M,t1,"synthetic / K 3, IR 10 / ",median,1.0
+M,t1,"synthetic / K 3, IR 10 / ",q25,0.927528440952301
+M,t1,"synthetic / K 3, IR 10 / ",q75,1.0
+M,t1,"synthetic / K 3, IR 10 / ",seconds,2.8598737999564037
+M,t1,"synthetic / K 3, IR 200 / ",p,32.0
+M,t1,"synthetic / K 3, IR 200 / ",features_nonzero,32.0
+M,t1,"synthetic / K 3, IR 200 / ",median,1.0
+M,t1,"synthetic / K 3, IR 200 / ",q25,0.7342821955680847
+M,t1,"synthetic / K 3, IR 200 / ",q75,1.0
+M,t1,"synthetic / K 3, IR 200 / ",seconds,6.626493300020229
+M,t1,"synthetic / K 6, IR 10 / ",p,41.0
+M,t1,"synthetic / K 6, IR 10 / ",features_nonzero,41.0
+M,t1,"synthetic / K 6, IR 10 / ",median,0.8033422231674194
+M,t1,"synthetic / K 6, IR 10 / ",q25,0.7505896091461182
+M,t1,"synthetic / K 6, IR 10 / ",q75,0.8404933214187622
+M,t1,"synthetic / K 6, IR 10 / ",seconds,12.927312699961476
+M,t1,"synthetic / K 6, IR 200 / ",p,41.0
+M,t1,"synthetic / K 6, IR 200 / ",features_nonzero,41.0
+M,t1,"synthetic / K 6, IR 200 / ",median,0.7066748142242432
+M,t1,"synthetic / K 6, IR 200 / ",q25,0.6606633067131042
+M,t1,"synthetic / K 6, IR 200 / ",q75,0.7772958278656006
+M,t1,"synthetic / K 6, IR 200 / ",seconds,32.02308389998507
+M,t1,"synthetic / K 10, IR 10 / ",p,53.0
+M,t1,"synthetic / K 10, IR 10 / ",features_nonzero,53.0
+M,t1,"synthetic / K 10, IR 10 / ",median,0.6871371269226074
+M,t1,"synthetic / K 10, IR 10 / ",q25,0.6176873445510864
+M,t1,"synthetic / K 10, IR 10 / ",q75,0.7650468349456787
+M,t1,"synthetic / K 10, IR 10 / ",seconds,32.28766370000085
+M,t1,"synthetic / K 10, IR 200 / ",p,53.0
+M,t1,"synthetic / K 10, IR 200 / ",features_nonzero,53.0
+M,t1,"synthetic / K 10, IR 200 / ",median,0.6754732131958008
+M,t1,"synthetic / K 10, IR 200 / ",q25,0.5806643962860107
+M,t1,"synthetic / K 10, IR 200 / ",q75,0.8011122345924377
+M,t1,"synthetic / K 10, IR 200 / ",seconds,83.33448650001083
+M,t1,real / dermatology / True,p,130.0
+M,t1,real / dermatology / True,features_nonzero,81.0
+M,t1,real / dermatology / True,median,1.0
+M,t1,real / dermatology / True,q25,1.0
+M,t1,real / dermatology / True,q75,1.0
+M,t1,real / dermatology / True,seconds,3.427040000038687
+M,t1,real / yeast / True,p,8.0
+M,t1,real / yeast / True,features_nonzero,7.0
+M,t1,real / yeast / True,median,0.4899353086948395
+M,t1,real / yeast / True,q25,0.4032299816608429
+M,t1,real / yeast / True,q75,0.5080993175506592
+M,t1,real / yeast / True,seconds,5.803150099993218
+M,t1,real / allbp / True,p,54.0
+M,t1,real / allbp / True,features_nonzero,22.0
+M,t1,real / allbp / True,median,1.0
+M,t1,real / allbp / True,q25,0.6282240897417068
+M,t1,real / allbp / True,q75,1.0
+M,t1,real / allbp / True,seconds,3.376391400001012
+M,t2,real,median,1.0
+M,t2,real,q25,0.6282240897417068
+M,t2,real,q75,1.0
+M,t2,synthetic,median,0.7550085186958313
+M,t2,synthetic,q25,0.6974727511405945
+M,t2,synthetic,q75,0.8208027780056
+M,check,synthetic cell median: lowest,regenerated,0.6754732131958008
+M,check,synthetic cell median: highest,regenerated,1.0

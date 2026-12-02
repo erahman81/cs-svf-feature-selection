@@ -3,3 +3,9 @@ openml_cache/
 __pycache__/
 *.log
 *.err
+results_full/
+results_fixedk/
+results_retiming/
+results_powershap_shap045/
+results_audit/
+results_review_2026_11_18/

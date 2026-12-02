@@ -26,6 +26,7 @@ sys.path.insert(0, str(ROOT))
 from cssvf.selectors.cs_svf import CSSVF, CSSVFConfig  # noqa: E402
 from cssvf.synthetic import GRID_MIN_CLASS, grid_cells, make_class_specific  # noqa: E402
 from cssvf.thresholds import Q_GRID, global_subset, per_class_subsets  # noqa: E402
+from synthetic_seeds import cell_seed  # noqa: E402
 
 KEY = ["delta", "K", "ir", "n_noise", "rep", "sign_flip"]
 
@@ -62,7 +63,7 @@ def main() -> int:
     print(f"{len(cells)} cells to run, {len(done)} already done")
     for c in cells:
         K = c["K"]
-        seed = 1000 * c["rep"] + 7 * K + int(c["ir"]) + c["n_noise"] + int(100 * c["delta"])
+        seed = cell_seed(c["delta"], K, c["ir"], c["n_noise"], c["rep"])
         X, y, truth = make_class_specific(
             K, c["ir"], c["n_noise"], delta=c["delta"], min_class=GRID_MIN_CLASS,
             sign_flip_class=K - 1 if c["sign_flip"] else None, seed=seed)

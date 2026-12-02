@@ -133,3 +133,49 @@ def test_global_rank_selector_matched_size():
     X, y, _ = make_class_specific(K=3, ir=5, n_noise=10, delta=1.0, min_class=40, seed=2)
     sel = make_selector("cs_svf_rank", n_jobs=2, k_override=4).fit(X, y, seed=5)
     assert len(sel.global_subset()) == 4
+
+
+# ---------------------------------------------------------------- code review (Oct 25, 2026)
+@pytest.mark.parametrize("n_s", [20, 100])
+def test_null_hit_rate_matches_r_over_ns_plus_one(n_s):
+    """Under exchangeability a null feature beats the r-th largest of n_s shadows with
+    probability exactly r / (n_s + 1); check it by Monte Carlo."""
+    rng = np.random.default_rng(0)
+    r = threshold_rank(n_s, 0.05)
+    draws = 40_000
+    scores = rng.standard_normal((draws, n_s + 1))           # column 0 = real null feature
+    thr = -np.sort(-scores[:, 1:], axis=1)[:, r - 1]
+    rate = float((scores[:, 0] > thr).mean())
+    p0 = null_hit_probability(n_s, 0.05)
+    assert p0 == r / (n_s + 1)
+    assert abs(rate - p0) < 4 * np.sqrt(p0 * (1 - p0) / draws)
+
+
+def test_global_ranking_orders_by_pvalue_then_mean_relevance():
+    """global_ranking: ascending binomial p-value, ties broken by descending mean relevance."""
+    from types import SimpleNamespace
+
+    from cssvf.thresholds import global_ranking
+
+    B, n_s, K = 6, 20, 2
+    shadow = np.zeros((B, n_s, K))
+    real = np.zeros((B, 4, K))
+    real[:, 0, :] = 1.0      # always above the shadows, mean 1.0
+    real[:, 1, :] = 3.0      # always above, mean 3.0 -> ties feature 0 on p-value, ranks first
+    real[:3, 2, :] = 2.0     # above in half the resamples -> larger p-value
+    real[:, 3, :] = -1.0     # never above
+    sel = SimpleNamespace(relevance_resamples_=real, shadow_relevance_resamples_=shadow,
+                          threshold_rank_=1, p0_=1 / 21)
+    assert list(global_ranking(sel, np.full(K, 0.5))) == [1, 0, 2, 3]
+
+
+def test_preprocessor_output_is_dense():
+    """CSSVF.fit calls np.asarray on X; the benchmark preprocessing must never emit sparse output."""
+    import pandas as pd
+    import scipy.sparse as sp
+
+    from cssvf.datasets import make_preprocessor
+
+    X = pd.DataFrame({"a": [1.0, 2.0, None, 4.0], "c": ["x", "y", "x", None]})
+    out = make_preprocessor(X).fit_transform(X)
+    assert not sp.issparse(out) and isinstance(out, np.ndarray)

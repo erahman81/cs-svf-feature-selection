@@ -1,0 +1,6 @@
+openml_id,message,n,gib
+1106,"Unable to allocate 88.5 GiB for an array with shape (11871826140,) and data type float64",10,88.5
+1113,Logistic regression failed to converge after maximum retries.,10,
+1596,Logistic regression failed to converge after maximum retries.,10,
+40672,Logistic regression failed to converge after maximum retries.,10,
+40685,Logistic regression failed to converge after maximum retries.,1,

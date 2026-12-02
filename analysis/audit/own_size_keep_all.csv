@@ -1,0 +1,21 @@
+label,folds,keep_all_folds,keep_all_pct,group
+anova,220,93,42.2727,global ranking
+boruta,220,58,26.3636,other
+cs_svf,220,50,22.7273,other
+cs_svf_global,220,39,17.7273,other
+cs_svf_rank,220,67,30.4545,global ranking
+gain,220,61,27.7273,global ranking
+l1_lr,220,85,38.6364,global ranking
+mi,220,84,38.1818,global ranking
+mrmr,220,86,39.0909,global ranking
+perclass_shap_topk,220,37,16.8182,other
+perm,220,68,30.9091,global ranking
+pineda_mi,220,67,30.4545,other
+powershap,220,11,5.0,other
+random,220,164,74.5455,other
+relieff,220,87,39.5455,global ranking
+rfecv,220,39,17.7273,other
+rus_shap_topk,220,65,29.5455,global ranking
+shap_select,139,0,0.0,other
+shap_select_val50,80,2,2.5,other
+shap_topk,220,59,26.8182,global ranking

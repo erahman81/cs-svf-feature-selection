@@ -33,6 +33,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from cssvf.selectors.cs_svf import CSSVF, CSSVFConfig  # noqa: E402
 from cssvf.synthetic import GRID_MIN_CLASS, grid_cells, make_class_specific  # noqa: E402
 from cssvf.thresholds import Q_GRID, global_subset, global_top, per_class_subsets  # noqa: E402
+from synthetic_seeds import cell_seed  # noqa: E402
 from run_synthetic import KEY, scores  # noqa: E402
 
 ABLATION_NOISE = (20, 200)
@@ -67,7 +68,7 @@ def main() -> int:
     for c in cells:
         K = c["K"]
         # Same seed rule as run_synthetic.py, so signed results can be checked against it.
-        seed = 1000 * c["rep"] + 7 * K + int(c["ir"]) + c["n_noise"] + int(100 * c["delta"])
+        seed = cell_seed(c["delta"], K, c["ir"], c["n_noise"], c["rep"])
         X, y, truth = make_class_specific(
             K, c["ir"], c["n_noise"], delta=c["delta"], min_class=min_class,
             sign_flip_class=K - 1 if flip else None, seed=seed)

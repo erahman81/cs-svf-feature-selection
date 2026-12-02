@@ -1,0 +1,19 @@
+datasets,family,metric,classifier,methods,n,chi2,p,primary_mean_rank,primary_position
+non-pilot 17,matched size with shap_select,macro_f1,xgb,15,17,72.6153468987497,6.460289350368096e-10,6.235294117647059,2
+non-pilot 17,matched size with shap_select,macro_f1,rf,15,17,89.16185819070905,5.463053452850434e-13,4.647058823529412,1
+non-pilot 17,matched size with shap_select,macro_f1,lr,15,17,103.8072554049102,8.801706727879039e-16,5.470588235294118,1
+non-pilot 17,matched size with shap_select,balanced_acc,xgb,15,17,84.03954316590936,5.005657208054868e-12,6.4411764705882355,4
+non-pilot 17,matched size with shap_select,balanced_acc,rf,15,17,110.18448739907024,5.15224555735011e-17,4.264705882352941,1
+non-pilot 17,matched size with shap_select,balanced_acc,lr,15,17,111.03383412727496,3.5252014749060616e-17,5.9411764705882355,3
+non-pilot 17,own size without shap_select,macro_f1,xgb,22,17,80.27842713330183,7.253927390072188e-09,7.882352941176471,2
+non-pilot 17,own size without shap_select,macro_f1,rf,22,17,95.36467284095076,1.8867951076331408e-11,5.617647058823529,1
+non-pilot 17,own size without shap_select,macro_f1,lr,22,17,96.2722694154384,1.3084735099907325e-11,6.5588235294117645,2
+non-pilot 17,own size without shap_select,balanced_acc,xgb,22,17,109.2437440822399,6.452464330090261e-14,9.205882352941176,5
+non-pilot 17,own size without shap_select,balanced_acc,rf,22,17,136.26710381051146,6.8648104006750975e-19,5.470588235294118,1
+non-pilot 17,own size without shap_select,balanced_acc,lr,22,17,127.32003626473244,3.1918581694195194e-17,6.088235294117647,1
+non-pilot 17,own size with shap_select,macro_f1,xgb,23,9,63.500894454382845,6.681515397322326e-06,7.111111111111111,2
+non-pilot 17,own size with shap_select,macro_f1,rf,23,9,66.27217753120661,2.5189489000607133e-06,6.611111111111111,2
+non-pilot 17,own size with shap_select,macro_f1,lr,23,9,75.25662233150776,9.607272392662987e-08,7.277777777777778,3
+non-pilot 17,own size with shap_select,balanced_acc,xgb,23,9,76.55660535584502,5.919068638646363e-08,8.0,2
+non-pilot 17,own size with shap_select,balanced_acc,rf,23,9,94.56238898756659,5.6680612984318274e-11,5.833333333333333,1
+non-pilot 17,own size with shap_select,balanced_acc,lr,23,9,98.27084730605849,1.2915241871015442e-11,6.944444444444445,2
