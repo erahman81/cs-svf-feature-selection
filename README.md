@@ -21,7 +21,8 @@ To reproduce analyses, unpack the `results/` folder of the results archive into 
 - Method frozen at tag `frozen-2026-10-21` (Oct 21, 2026); the selector code (`cssvf/selectors/`) and `run.py` are
   unchanged since. `cssvf/datasets.py` gained cleaning rule 5 (target-leakage columns) on Oct 24, after the
   benchmark had run (manuscript Section 5.1); it affects only cardiotocography.
-- This archive passed the manuscript number check on the submitted manuscript (v14, Nov 24, 2026; `analysis/numbers/out_v14/`).
+- This archive passed the manuscript number check on the submitted manuscript (`analysis/numbers/out_v15/`; v15 differs from v14,
+  `out_v14/`, only in the release sentence of Section 5.8 that gives the repository and results links).
 - Environments: main environment pinned in `requirements.txt` and locked in `analysis/audit/lock/cs-svf_pip_freeze.txt`
   (Python 3.11, scikit-learn 1.9.1, XGBoost 3.2.0, SHAP 0.51.0, statsmodels 0.15.0, Shap-select 0.1.2);
   Powershap environment locked in `analysis/audit/lock/ps045_pip_freeze.txt` (Powershap 0.1.0.1, SHAP 0.45.1).
@@ -211,7 +212,7 @@ Powershap was run in the separate SHAP 0.45.1 environment. The launchers in `scr
 lines and thread settings used.
 
 The number check (`analysis/numbers/`) traces every number printed in the manuscript to one file and row of this
-archive; `analysis/numbers/out_v14/number_gate.csv` lists each number with its source. The Python version, GPU model
+archive; `analysis/numbers/out_v15/number_gate.csv` lists each number with its source. The Python version, GPU model
 and the Powershap and Shap-select versions are read from `ENVIRONMENT.md`; the package versions are also in the
 locked package lists.
 GPU runs (the nonlinear design and ablation A7) used an NVIDIA RTX 3070; everything compared with the real-data

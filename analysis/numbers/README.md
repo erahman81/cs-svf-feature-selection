@@ -8,11 +8,12 @@ NO_FILE numbers are stated results with no tracked file; they are listed and eac
 | File | Role |
 |---|---|
 | `number_gate.py` | Tokenizer, exemption rules, report. Docstring has the rerun order. |
-| `claims.py` | Prose claims: anchor text, printed value, source spec. Follows the submitted manuscript (v14). |
+| `claims.py` | Prose claims: anchor text, printed value, source spec. Follows the submitted manuscript (v15). |
 | `tables.py` | Cell-by-cell rules for Tables 1, 2, 5-11 and the Supplement S5 exclusion table. |
 | `resolve.py` | Source specs (`csv:`, `AGG(csv:)`, `s6:`, `md:`, `code:`, `py:`) and the comparison at printed precision. |
 | `raw_counts.py` | Writes tracked summaries of git-ignored results: `raw_counts.csv`, `shap_select_status.csv`, `shap_select_errors.csv`, `superseded_ctg_macro_f1.csv`, `pilot_rules.csv` (all in `analysis_final_v2/`). |
-| `out_v14/` | Gate output for the submitted manuscript (v14, Nov 24, 2026): PASS, 2,970 numbers traced, 870 exempt, no MISMATCH, NO_FILE, NO_SOURCE, UNTRACED or STALE. Earlier gate runs on draft versions are not included. |
+| `out_v15/` | Gate output for the submitted manuscript (v15, Dec 2, 2026: v14 plus the Section 5.8 release links): PASS, same counts as v14. |
+| `out_v14/` | Gate output for manuscript v14 (Nov 24, 2026): PASS, 2,970 numbers traced, 870 exempt, no MISMATCH, NO_FILE, NO_SOURCE, UNTRACED or STALE. Earlier gate runs on draft versions are not included. |
 
 Other sources added for the gate: `analysis/audit/signflip_diagnostic.py` and `.csv` (Supplement S8 diagnostic, rebuilt Nov 7) and `analysis/audit/lock/powershap-0.1.0.1-requires.txt` (PyPI metadata).
 
