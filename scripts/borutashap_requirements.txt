@@ -1,0 +1,13 @@
+# Separate environment for BorutaShap 1.0.17 (Python 3.11). It fails with shap 0.46 and scipy 1.12.
+numpy==1.26.4
+scipy==1.11.4
+scikit-learn==1.3.2
+xgboost==2.1.4
+shap==0.44.1
+pandas==2.1.4
+statsmodels==0.14.1
+matplotlib==3.8.4
+seaborn==0.13.2
+tqdm
+boruta==0.4.3
+BorutaShap==1.0.17

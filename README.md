@@ -1,8 +1,8 @@
 # CS-SVF: code and results
 
-Code and results for the manuscript "Class-Specific Shapley Value Feature Selection (CS-SVF): A Self-Sizing
-Class-Contrast Selector for Imbalanced Multi-Class Data". It holds the code used for every reported result,
-the fixed fold assignments, seeds, dataset metadata and preprocessing configuration, and every per-fold result file.
+Code and results for the manuscript "CS-SVF: Stable self-sizing Shapley feature selection for multi-class data". It holds the
+experiment code, the fixed fold assignments, seeds, dataset metadata and preprocessing configuration; per-fold
+results are in the Zenodo archive below, except for the BorutaShap comparison (see its section).
 User names, machine names and absolute paths were replaced by placeholders such as `<user>` or `<workdir>`;
 no result value was changed.
 
@@ -21,11 +21,20 @@ To reproduce analyses, unpack the `results/` folder of the results archive into 
 - Method frozen at tag `frozen-2026-10-21` (Oct 21, 2026); the selector code (`cssvf/selectors/`) and `run.py` are
   unchanged since. `cssvf/datasets.py` gained cleaning rule 5 (target-leakage columns) on Oct 24, after the
   benchmark had run (manuscript Section 5.1); it affects only cardiotocography.
-- This archive passed the manuscript number check on the submitted manuscript (`analysis/numbers/out_v15/`; v15 differs from v14,
-  `out_v14/`, only in the release sentence of Section 5.8 that gives the repository and results links).
+- The manuscript number check in `analysis/numbers/out_v15/` passed on manuscript version v15 (v15 differs from v14,
+  `out_v14/`, only in the release sentence of Section 5.8 that gives the repository and results links). It predates the
+  BorutaShap comparison and does not cover its numbers.
 - Environments: main environment pinned in `requirements.txt` and locked in `analysis/audit/lock/cs-svf_pip_freeze.txt`
   (Python 3.11, scikit-learn 1.9.1, XGBoost 3.2.0, SHAP 0.51.0, statsmodels 0.15.0, Shap-select 0.1.2);
   Powershap environment locked in `analysis/audit/lock/ps045_pip_freeze.txt` (Powershap 0.1.0.1, SHAP 0.45.1).
+
+## BorutaShap comparison (December 2026)
+
+`scripts/run_borutashap.py` runs BorutaShap 1.0.17 on the 22 datasets and the main synthetic design, plus a check
+against BorutaPy. The selection itself (`scripts/borutashap_worker.py`) runs in a separate environment, pinned in
+`scripts/borutashap_requirements.txt`; everything else uses the main environment. The comparison needs the
+`results_full/` folder of the results archive for the BorutaPy check only. Its per-fold outputs and summary scripts
+are not in this repository or in the Zenodo archive yet.
 
 ## Data
 
