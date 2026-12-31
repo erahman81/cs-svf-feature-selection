@@ -2,7 +2,7 @@
 
 Code and results for the manuscript "CS-SVF: Stable self-sizing Shapley feature selection for multi-class data". It holds the
 experiment code, the fixed fold assignments, seeds, dataset metadata and preprocessing configuration; per-fold
-results are in the Zenodo archive below, except for the BorutaShap comparison (see its section).
+results are in the Zenodo archive below, and those of the BorutaShap comparison are in this repository.
 User names, machine names and absolute paths were replaced by placeholders such as `<user>` or `<workdir>`;
 no result value was changed.
 
@@ -10,7 +10,7 @@ no result value was changed.
 
 | Part | Contents |
 |---|---|
-| this repository | The code. `cssvf/` method and baselines, `run.py`, `scripts/` (runners, seeds, queue launchers), `analysis/` (every analysis script and its tracked output, including `analysis/numbers/` and `analysis/review_2026_11_18/`), `analysis_final_v2/` (main analysis tables), `figures/`, `splits/` (fixed outer folds), `data_meta/` (dataset table and cleaning metadata), `tests/`, `requirements.txt`. |
+| this repository | The code. `cssvf/` method and baselines, `run.py`, `scripts/` (runners, seeds, queue launchers), `analysis/` (every analysis script and its tracked output, including `analysis/numbers/` and `analysis/review_2026_11_18/`), `analysis_final_v2/` (main analysis tables), `results_borutashap_2026_12_28/` (per-fold results of the BorutaShap comparison), `figures/` (the current manuscript's figures are in `figures/current/`), `splits/` (fixed outer folds), `data_meta/` (dataset table and cleaning metadata), `tests/`, `requirements.txt`. |
 | results archive (Zenodo: https://doi.org/10.5281/zenodo.24743892) | Per-fold outputs that are too large for version control: `results_full/` (22-dataset benchmark: per-fold result CSVs and selected subsets per selector), `results/` (pilot runs and `synthetic/` studies after the collision-free seed rerun), `results_fixedk/` (fixed-k stability check), `results_retiming/` (isolated re-timing, Table 11), `results_powershap_shap045/` (Powershap rerun under SHAP 0.45.1), `results_audit/` (per-instance predictions for the duplicate-row analysis, S11), `results_review_2026_11_18/` (ablation A9 and the review checks). |
 
 To reproduce analyses, unpack the `results/` folder of the results archive into this repository, so that
@@ -32,9 +32,26 @@ To reproduce analyses, unpack the `results/` folder of the results archive into 
 
 `scripts/run_borutashap.py` runs BorutaShap 1.0.17 on the 22 datasets and the main synthetic design, plus a check
 against BorutaPy. The selection itself (`scripts/borutashap_worker.py`) runs in a separate environment, pinned in
-`scripts/borutashap_requirements.txt`; everything else uses the main environment. The comparison needs the
-`results_full/` folder of the results archive for the BorutaPy check only. Its per-fold outputs and summary scripts
-are not in this repository or in the Zenodo archive yet.
+`scripts/borutashap_requirements.txt`; everything else uses the main environment. The run itself needs the
+`results_full/` folder of the results archive for the BorutaPy check only. 
+
+| Path | Contents |
+|---|---|
+| `results_borutashap_2026_12_28/<OpenML id>/borutashap__<classifier>.csv` | main arm: CS-SVF's surrogate inside BorutaShap; 22 datasets x 10 folds x 3 classifiers, all finished |
+| `results_borutashap_2026_12_28/<OpenML id>/borutashap_rf__<classifier>.csv` | the package with its default random forest; folds over the one-hour limit have status `did_not_finish` (17 of 22 datasets finished) |
+| `results_borutashap_2026_12_28/synthetic/borutashap_main.csv` | 360 cells of the synthetic main design |
+| `results_borutashap_2026_12_28/borutapy_check/` | fold 0:0 agreement of BorutaPy with the stored Boruta subsets |
+| `analysis/borutashap_2026_12_28/` | summary scripts and their output (`out/`) |
+
+To rebuild the summaries (they also read the CS-SVF rows, so unpack the results archive first):
+
+```
+python analysis/borutashap_2026_12_28/borutashap_summary.py . . openml_cache analysis/borutashap_2026_12_28/out
+python analysis/borutashap_2026_12_28/borutashap_summary.py . . openml_cache analysis/borutashap_2026_12_28/out borutashap_rf
+python analysis/borutashap_2026_12_28/effect_rope.py analysis/final_v2/effect_sizes.py analysis/final_v2/final_analysis_v2.py analysis/borutashap_2026_12_28/out
+python analysis/borutashap_2026_12_28/borutashap_rf_extra.py analysis/borutashap_2026_12_28/out
+python analysis/borutashap_2026_12_28/borutashap_synthetic.py
+```
 
 ## Data
 
@@ -227,7 +244,21 @@ locked package lists.
 GPU runs (the nonlinear design and ablation A7) used an NVIDIA RTX 3070; everything compared with the real-data
 benchmark ran on the CPU.
 
-## Where each table, figure and supplement comes from
+## Tables and figures of the current manuscript
+
+The current manuscript is a shorter version of v15 with the BorutaShap comparison added. Its results come from these files.
+
+| Item | Files |
+|---|---|
+| Table 3, Figure 2 | `analysis_final_v2/stability_per_dataset.csv`, `analysis/stability_fixedk/outputs/`, `analysis/review_2026_11_18/out/b4_real_stability.csv`, `analysis/borutashap_2026_12_28/out/borutashap_stability_per_dataset.csv` |
+| Table 4, Figure 3, Tables S10 and S17a to S17d | `analysis_final_v2/` (`effect_sizes.csv`, `friedman.csv`, `wilcoxon_holm_full_family.csv`, `bayes_signed_rank.csv`, `wins_ties_losses.csv`), `analysis/audit/powershap_shap045_compare.csv`; BorutaShap rows: `borutashap_effects.csv` and `borutashap_tests.csv` in `analysis/borutashap_2026_12_28/out/` |
+| Table 5, Figure 4, Table S19a | `analysis_final_v2/ablations_synthetic.csv`, `analysis_final_v2/section6_values.csv`, `analysis/review_2026_11_18/out/b4_synthetic.csv` |
+| Tables S17e to S17g | `analysis/borutashap_2026_12_28/out/` |
+| Table S17h | output of `analysis/borutashap_2026_12_28/borutashap_synthetic.py` |
+| Table S19b | `analysis/retiming/retiming_summary.csv` |
+| Figures 1 to 4 and S1 | `figures/current/` (`figure1.py`, `figure4.py`, `make_figures_current.py`) |
+
+## Where each table, figure and supplement of version v15 comes from
 
 Built from the number check. Result files hold the printed values (← the script that writes them); design constants and inputs are code or metadata files read directly.
 

@@ -1,0 +1,1 @@
+{"dataset_id": 181, "p": 8, "stored": [0, 1, 2, 3, 6], "borutapy": {"arm": "borutapy", "selection_time_s": 45.53323430009186, "fallback": false, "union": [0, 1, 2, 3], "status": "ok", "n_tentative": 1, "hits": [-1, -1, -1, -1, -5, -4, -2, -3]}, "ours_other_seed": [0, 1, 2, 3, 6], "jaccard_borutapy_vs_stored": 0.8, "jaccard_other_seed_vs_stored": 1.0}

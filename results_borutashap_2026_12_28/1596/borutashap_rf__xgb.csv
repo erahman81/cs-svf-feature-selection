@@ -1,0 +1,11 @@
+dataset_id,repeat,fold,seed,selector,classifier,mode,n_train,n_test,p,K_after_filter,ir_after_filter,n_selected_union,mean_n_selected_per_class,macro_f1,balanced_acc,minority_recall,mcc,auc_ovo_macro,auprc_ovr_macro,log_loss,ece,selection_time_s,train_time_s,predict_time_s,selected_union_json,selected_per_class_json,package_versions_hash,git_commit,hostname,status
+1596,0,0,218570190,borutashap_rf,xgb,global,50000,116203,97,7,103.1311,1,,,,,,,,,,3601.0,,,[0],,913a04dd4567,485faefef0ed3bdda0c3837b32d6120283388c6b,<host>,did_not_finish
+1596,0,1,218570191,borutashap_rf,xgb,global,50000,116203,97,7,103.1311,1,,,,,,,,,,3601.0,,,[0],,913a04dd4567,485faefef0ed3bdda0c3837b32d6120283388c6b,<host>,did_not_finish
+1596,0,2,218570192,borutashap_rf,xgb,global,50000,116202,97,7,103.1311,1,,,,,,,,,,inf,,,[0],,913a04dd4567,485faefef0ed3bdda0c3837b32d6120283388c6b,<host>,did_not_finish
+1596,0,3,218570193,borutashap_rf,xgb,global,49999,116202,98,7,103.1311,1,,,,,,,,,,inf,,,[0],,913a04dd4567,485faefef0ed3bdda0c3837b32d6120283388c6b,<host>,did_not_finish
+1596,0,4,218570194,borutashap_rf,xgb,global,49999,116202,98,7,103.1311,1,,,,,,,,,,inf,,,[0],,913a04dd4567,485faefef0ed3bdda0c3837b32d6120283388c6b,<host>,did_not_finish
+1596,1,0,218570200,borutashap_rf,xgb,global,50000,116203,97,7,103.1311,1,,,,,,,,,,inf,,,[0],,913a04dd4567,485faefef0ed3bdda0c3837b32d6120283388c6b,<host>,did_not_finish
+1596,1,1,218570201,borutashap_rf,xgb,global,50000,116203,97,7,103.1311,1,,,,,,,,,,inf,,,[0],,913a04dd4567,485faefef0ed3bdda0c3837b32d6120283388c6b,<host>,did_not_finish
+1596,1,2,218570202,borutashap_rf,xgb,global,50000,116202,97,7,103.1311,1,,,,,,,,,,inf,,,[0],,913a04dd4567,485faefef0ed3bdda0c3837b32d6120283388c6b,<host>,did_not_finish
+1596,1,3,218570203,borutashap_rf,xgb,global,49999,116202,97,7,103.1311,1,,,,,,,,,,inf,,,[0],,913a04dd4567,485faefef0ed3bdda0c3837b32d6120283388c6b,<host>,did_not_finish
+1596,1,4,218570204,borutashap_rf,xgb,global,49999,116202,97,7,103.1311,1,,,,,,,,,,inf,,,[0],,913a04dd4567,485faefef0ed3bdda0c3837b32d6120283388c6b,<host>,did_not_finish

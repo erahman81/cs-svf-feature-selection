@@ -1,4 +1,4 @@
-# Registers and starts the scheduled task "cssvf-borutashap" (same pattern as "dupaudit-full").
+# Registers and starts the scheduled task "cssvf-borutashap".
 $root = Split-Path -Parent $PSScriptRoot
 $out = Join-Path $root "results_borutashap_2026_12_28"
 New-Item -ItemType Directory -Force $out | Out-Null

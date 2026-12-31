@@ -10,7 +10,7 @@ classifiers and the row schema are run.py's own, in the main environment.
                     next to our Boruta rerun with another seed (the seed-to-seed noise level)
 
 Budget: one hour per selection. A longer one is killed and recorded as did_not_finish; if folds 0:0 and 0:1 of a
-dataset both run out, its other folds are recorded as did_not_finish without running (the Shap-select rule, D-016).
+dataset both run out, its other folds are recorded as did_not_finish without running (the Shap-select rule).
 Everything goes to results_borutashap_2026_12_28/, so final_analysis_v2.py does not pick it up. Finished folds,
 datasets and cells are skipped, so a stopped run resumes.
 """
